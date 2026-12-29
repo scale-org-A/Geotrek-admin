@@ -233,7 +233,7 @@ importlib-metadata==10.2.0
     # via pygal
 importlib-resources==7.1.0
     # via swagger-spec-validator
-inflection==0.5.1
+inflection==0.6.1
     # via
     #   drf-spectacular
     #   drf-yasg
