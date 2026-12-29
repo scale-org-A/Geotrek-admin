@@ -1,0 +1,641 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-28 17:56+0200\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: German <https://weblate.makina-corpus.net/projects/geotrek-admin/trekking/de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Weblate 5.13.3\n"
+
+#, python-format
+msgid "Difficulty with id '%s' already exists"
+msgstr "Ein Problem mit der id %s existiert bereits"
+
+#, python-brace-format
+msgid "Difficulty id {old} was changed to {new} successfully."
+msgstr "Die ID der Schwierigkeit wurde erfolgreich von {old} auf {new} geändert."
+
+msgid "Color"
+msgstr ""
+
+msgid "Practices"
+msgstr "Praktik"
+
+msgid "Trekking"
+msgstr "Route"
+
+msgid "Provider"
+msgstr ""
+
+msgid "Trek"
+msgstr "Route"
+
+msgid "Children"
+msgstr ""
+
+msgid "Select children in order"
+msgstr ""
+
+msgid "Hidden ordered children"
+msgstr "Versteckte ordinierte Kinder"
+
+msgid "Main"
+msgstr "Basic"
+
+msgid "Advanced"
+msgstr "Fortgeschritten"
+
+msgid "Accessibility"
+msgstr "Zugänglichkeit"
+
+msgid "Insert service:"
+msgstr "Fügen Sie einen Service ein:"
+
+msgid "One of the rating scale used is not part of the practice chosen"
+msgstr ""
+
+msgid "Cannot add children because this trek is itself a child."
+msgstr "Es ist nicht möglich, Kinder hinzuzufügen, da diese Route selbst ein Kind ist."
+
+#, python-format
+msgid "Cannot use parent trek %(name)s as a child trek."
+msgstr ""
+
+msgid "Cancel"
+msgstr "Stornieren"
+
+msgid "Create"
+msgstr "Schaffen"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Distance"
+msgstr "Länge"
+
+msgid "Touristic contents and events will associate within this distance (meters)"
+msgstr "Touristische Inhalte und Veranstaltungen werden entsprechend dieser Entfernung zugeordnet.(meter)"
+
+msgid "Cirkwi locomotion"
+msgstr "Locomotion Cirkwi"
+
+msgid "Order"
+msgstr "Ordnung"
+
+msgid "Alphabetical order if blank"
+msgstr "Alphabetische Reihenfolge, wenn leer"
+
+msgid "Color of the practice, only used in mobile."
+msgstr ""
+
+msgid "Practice"
+msgstr "Praktik"
+
+msgid "Rating scale"
+msgstr ""
+
+msgid "Rating scales"
+msgstr ""
+
+msgid "Scale"
+msgstr ""
+
+msgid "Rating"
+msgstr ""
+
+msgid "Ratings"
+msgstr ""
+
+msgid "Departure"
+msgstr "Abreise"
+
+msgid "Departure description"
+msgstr "Beschreibung der Abreise"
+
+msgid "Arrival"
+msgstr "Ankunftszeit"
+
+msgid "Arrival description"
+msgstr "Beschreibung der Ankunft"
+
+msgid "Description teaser"
+msgstr "Beschreibung des Teasers"
+
+msgid "A brief summary (map pop-ups)"
+msgstr "Kurze Zusammenfassung (Blaseninfo auf der Karte)"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Complete description"
+msgstr "Vollständige Beschreibung"
+
+msgid "Ambiance"
+msgstr "Atmosphäre"
+
+msgid "Main attraction and interest"
+msgstr "Hauptattraktion und Interessen"
+
+msgid "Access"
+msgstr "Straßenzugang"
+
+msgid "Best way to go"
+msgstr "Empfohlener Zugang"
+
+msgid "Duration"
+msgstr "Dauer"
+
+msgid "In hours (1.5 = 1 h 30, 24 = 1 day, 48 = 2 days)"
+msgstr "In Stunden (1.5 = 1 h 30, 24 = 1 Tag, 48 = 2 Tage)"
+
+msgid "Advised parking"
+msgstr "Empfohlener Parkplatz"
+
+msgid "Where to park"
+msgstr "Wo parken"
+
+msgid "Parking location"
+msgstr "Parkplätze"
+
+msgid "Public transport"
+msgstr "Öffentlicher Transport"
+
+msgid "Train, bus (see web links)"
+msgstr "Zug, Bus (siehe Weblinks)"
+
+msgid "Advice"
+msgstr "Handlungsempfehlungen"
+
+msgid "Risks, danger, best period, ..."
+msgstr "Risiken, Gefahr, Bestzeit,..."
+
+msgid "Ratings description"
+msgstr ""
+
+msgid "Gear"
+msgstr ""
+
+msgid "Gear needed, adviced ..."
+msgstr ""
+
+msgid "Themes"
+msgstr "Themen"
+
+msgid "Main theme(s)"
+msgstr "Hauptthema(s)"
+
+msgid "Networks"
+msgstr "Netzwerke"
+
+msgid "Hiking networks"
+msgstr "Route Netzwerke"
+
+msgid "Accessibility type"
+msgstr ""
+
+msgid "Accessibility advice"
+msgstr ""
+
+msgid "Specific elements allowing to appreciate the context of the itinerary for PRMs (advice, delicate passages, etc.)"
+msgstr ""
+
+msgid "Accessibility covering"
+msgstr ""
+
+msgid "Description of the surfaces encountered on the entire route. Track, path, road + type of surface (stony, presence of stones, sand, paving, slab...)"
+msgstr ""
+
+msgid "Level accessibility"
+msgstr ""
+
+msgid "Beginner (Little drop – terrain without difficulties) / Experienced (Significant slope – Technical terrain, with obstacles)"
+msgstr ""
+
+msgid "Accessibility exposure"
+msgstr ""
+
+msgid "Description of exposures and shaded areas. Shaded, High exposure, Presence of shaded areas"
+msgstr ""
+
+msgid "Accessibility infrastructure"
+msgstr ""
+
+msgid "Any specific accessibility infrastructure"
+msgstr ""
+
+msgid "Accessibility signage"
+msgstr ""
+
+msgid "Description of the size, shape and colors of signages."
+msgstr ""
+
+msgid "Accessibility slope"
+msgstr ""
+
+msgid "Description of the slope: greater than 10% (Requires assistance when the slope is greater than 8%); slope break"
+msgstr ""
+
+msgid "Accessibility width"
+msgstr ""
+
+msgid "Description of the narrowing of the trails and the minimum width for wheelchairs (Trail>0.90 m, Joëlette, Narrow trail requiring strong driving technique)"
+msgstr ""
+
+msgid "Route"
+msgstr "Weg"
+
+msgid "Difficulty"
+msgstr "Schwierigkeit"
+
+msgid "Web links"
+msgstr "Weblinks"
+
+msgid "External resources"
+msgstr "Externe Ressourcen"
+
+msgid "Information desks"
+msgstr "Information Standorte"
+
+msgid "Where to obtain information"
+msgstr "Wo Sie Informationen erhalten können"
+
+msgid "Points of reference"
+msgstr "Referenzpunkt"
+
+msgid "Source"
+msgstr "Quelle"
+
+msgid "Portal"
+msgstr "Portal-Portal"
+
+msgid "Labels"
+msgstr ""
+
+msgid "Second external id"
+msgstr "Zweite externe ID"
+
+msgid "Excluded POIs"
+msgstr "Ausgeschlossene POI"
+
+msgid "Reservation system"
+msgstr ""
+
+msgid "Reservation ID"
+msgstr "ID reservation"
+
+msgid "Treks"
+msgstr "Route"
+
+msgid "Formated duration"
+msgstr "Formatierte Dauer"
+
+msgid "Cannot use itself as child trek."
+msgstr "Es ist nicht möglich, eine Route als eigenes Kind zu benutzen."
+
+msgid "Sensitive area"
+msgstr "Empfindlicher Bereich"
+
+msgid "POIs"
+msgstr "POIs"
+
+msgid "Services"
+msgstr "Dienstleistungen"
+
+msgid "Signages"
+msgstr ""
+
+msgid "Infrastructures"
+msgstr ""
+
+msgid "Published treks"
+msgstr "Publizierte Routen"
+
+msgid "Trek network"
+msgstr "Routen Netzwerk"
+
+msgid "Trek networks"
+msgstr "Wander netzwerke"
+
+msgid "Cirkwi tag"
+msgstr "Cirkwi Tag"
+
+msgid "Accessibilities"
+msgstr "Zugänglichkeit"
+
+msgid "Accessibility level"
+msgstr ""
+
+msgid "Accessibility levels"
+msgstr ""
+
+msgid "Routes"
+msgstr "Weg"
+
+msgid "Difficulty level"
+msgstr "Schwierigkeitsgrad"
+
+msgid "Cirkwi level"
+msgstr "Cirkwi Level"
+
+msgid "Between 1 and 8"
+msgstr "Zwischen 1 und 8"
+
+msgid "Difficulty levels"
+msgstr "Schwierigkeitsgrade"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Web link"
+msgstr "Weblink"
+
+msgid "Web link category"
+msgstr "Weblink-Kategorie"
+
+msgid "Web link categories"
+msgstr "Weblink-Kategorien"
+
+msgid "History, details,  ..."
+msgstr "Geschichte, Details"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "POI"
+msgstr "POIs"
+
+msgid "Published POIs"
+msgstr "Publizierte POIs"
+
+msgid "Cirkwi POI category"
+msgstr "POI Cirkwi Kategorie"
+
+msgid "POI type"
+msgstr "Art des POI"
+
+msgid "POI types"
+msgstr "Arten von POIs"
+
+msgid "Public name (Change carefully)"
+msgstr ""
+
+msgid "Service type"
+msgstr "Art der Dienstleistung"
+
+msgid "Service types"
+msgstr "Arten von Dienstleistungen"
+
+msgid "Service"
+msgstr "Dienstleistung"
+
+msgid "Published"
+msgstr "Publiziert"
+
+msgid "Published Services"
+msgstr "Dienstleistungen Publiziert"
+
+#, python-format
+msgid "Bad value '%(val)s' for field %(src)s. Should be like '2h30', '2,5' or '2.5'"
+msgstr ""
+
+#, python-brace-format
+msgid "Not contiguous segment {i} ({distance} m) for geometry for field '{src}'"
+msgstr "Das Segment {i} ist in der Feldgeometrie nicht kontinuierlich ({distance} m) '{src}'"
+
+#, python-brace-format
+msgid "Invalid geometry type for field '{src}'. Should be LineString, not {geom_type}"
+msgstr "Der Geometrietyp des Feldes '{src}' ist ungültig. Es sollte sein LineString, nicht {geom_type}"
+
+#, python-format
+msgid "Trying to retrieve children for missing trek: could not find trek with UUID %(key)s"
+msgstr ""
+
+#, python-format
+msgid "An error occurred in children generation: %(message)s"
+msgstr ""
+
+#, python-format
+msgid "APIDAE Trek #%(eid_val)s at line %(line)s"
+msgstr ""
+
+msgid "A service type must be specified in the parser configuration."
+msgstr ""
+
+msgid "Trek geometry is None"
+msgstr ""
+
+#, python-brace-format
+msgid "Invalid geometry for field '{src}'. Should contain coordinates"
+msgstr ""
+
+msgid "Bad value for parking geometry: should be a Point"
+msgstr ""
+
+#, python-brace-format
+msgid "License '{val}' did not exist in Geotrek-admin and was automatically created"
+msgstr ""
+
+#, python-brace-format
+msgid "License '{val}' does not exist in Geotrek-admin. Please add it"
+msgstr ""
+
+msgid "Attached files"
+msgstr ""
+
+msgid "None"
+msgstr "Keine"
+
+msgid "Thumbnail"
+msgstr "Thumbnail"
+
+msgid "Elevation"
+msgstr "Elevation"
+
+msgid "Attribution"
+msgstr "Fotonachweis"
+
+msgid "Powered by http://geotrek.fr"
+msgstr "Unterstützt von http://geotrek.fr"
+
+msgid "Your pictures should have the same ratio (height/width) for a better apparence in public portal."
+msgstr "Ihre Bilder müssen das gleiche Verhältnis (Höhe/Breite) haben, um besser in das öffentliche Portal integriert werden zu können."
+
+msgid "Public print"
+msgstr "Öffentliches Drucken"
+
+msgid "Print"
+msgstr "Druck"
+
+msgid "Public print booklet"
+msgstr ""
+
+msgid "Print booklet"
+msgstr ""
+
+msgid "GPX"
+msgstr "GPX"
+
+msgid "KML"
+msgstr "KML"
+
+msgid "Trek's POIs"
+msgstr ""
+
+msgid "Trek's services"
+msgstr ""
+
+msgid "Trek's signages"
+msgstr ""
+
+msgid "Trek's infrastructures"
+msgstr ""
+
+msgid "Itinerancy"
+msgstr "Roaming"
+
+msgid "Child of:"
+msgstr "Kind von:"
+
+msgid "Parent of:"
+msgstr "Elternteil von:"
+
+msgid "Map"
+msgstr "Karte"
+
+msgid "Add a point of reference"
+msgstr "Einen Referenzpunkt hinzufügen"
+
+msgid "Move points of reference"
+msgstr "Einen Referenzpunkt verschieben"
+
+msgid "Delete a point of reference"
+msgstr "Löschen eines Referenzpunktes"
+
+msgid "Set the parking location"
+msgstr "Définir l'emplacement du parking"
+
+msgid "Move the parking location"
+msgstr "Definieren Sie den Parkplatz"
+
+msgid "Delete the parking location"
+msgstr "Löschen Sie den Parkplatz"
+
+msgid "Add relation"
+msgstr "Beziehung hinzufügen"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Powered by geotrek.fr"
+msgstr "Angetrieben von geotrek.fr"
+
+msgid "Useful information"
+msgstr "Praktische Informationen"
+
+msgid "Length"
+msgstr "Länge"
+
+msgid "Trek ascent"
+msgstr "Positiver Aufstieg"
+
+msgid "Markings"
+msgstr "Befeuerung"
+
+msgid "Cities"
+msgstr ""
+
+msgid "Altimetric profile"
+msgstr "Höhenmesserprofil"
+
+msgid "Min elevation"
+msgstr "Min. Höhe"
+
+msgid "Max elevation"
+msgstr "Max. Höhe"
+
+msgid "Stages"
+msgstr "Etappen"
+
+msgid "On your path..."
+msgstr "Auf dem Weg..."
+
+msgid "All useful information"
+msgstr "Alle praktischen Informationen"
+
+msgid "Advices"
+msgstr "Empfehlungen"
+
+msgid "How to come ?"
+msgstr ""
+
+msgid "Transports"
+msgstr "Transporte"
+
+msgid "Slope"
+msgstr ""
+
+msgid "Width"
+msgstr ""
+
+msgid "Signage"
+msgstr ""
+
+msgid "Covering"
+msgstr ""
+
+msgid "Exposure"
+msgstr ""
+
+msgid "Environmental sensitive areas"
+msgstr "Umweltsensible Bereiche"
+
+msgid ""
+"\n"
+"              Along your trek, you will go through sensitive areas related to the presence of a specific species or\n"
+"              environment. In these areas, an appropriate behaviour allows to contribute to their preservation. For\n"
+"              detailed information, specific forms are accessible for each area.\n"
+"            "
+msgstr ""
+"\n"
+"Auf Ihrer Reiseroute durchqueren Sie Gebiete mit hoher Empfindlichkeit, die mit dem Vorhandensein einer bestimmten Art oder Umgebung zusammenhängen.In diesen Bereichen hilft ein angepasstes Verhalten, sie zu erhalten.Für detailliertere Informationen stehen für jeden Bereich spezifische Blätter zur Verfügung."
+
+msgid "Sensitivity period:"
+msgstr "Empfindlichkeitszeitraum:"
+
+msgid "Contact:"
+msgstr "Kontakt:"
+
+msgid "Add a new trek"
+msgstr "Eine Route hinzufügen"
+
+msgid "Add a new poi"
+msgstr "Hinzufügen eine POI"
+
+msgid "Add a new service"
+msgstr "Einen Dienst hinzufügen"
+
+msgid "Add Web link"
+msgstr "Weblink hinzufügen"
+
+msgid "Geographical location"
+msgstr "Geographische Lage"
+
+msgid "The national park is an unrestricted natural area but subjected to regulations which must be known by all visitors."
+msgstr "Der Nationalpark ist ein natürliches Gebiet, das für alle zugänglich ist, aber Vorschriften unterliegt, die zur Vorbereitung Ihres Aufenthalts nützlich sind."
+
+msgid "This hike is in the core of the national park"
+msgstr "Diese Wanderung befindet sich im Herzen des Nationalparks."

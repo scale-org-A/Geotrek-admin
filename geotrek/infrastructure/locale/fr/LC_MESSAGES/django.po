@@ -1,0 +1,127 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-28 17:56+0200\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: J-E Castagnede <jean-etienne.castagnede@makina-corpus.com>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/infrastructure/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Infrastructure"
+msgstr "Aménagement"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Intervention year"
+msgstr "Année d'intervention"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Trail"
+msgstr "Sentier"
+
+msgid "Maintenance difficulty"
+msgstr "Niveau des interventions"
+
+msgid "Usage difficulty"
+msgstr "Niveau des usagers"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "Implantation year"
+msgstr "Année d'implantation"
+
+msgid "Building"
+msgstr "Ouvrage"
+
+msgid "Facility"
+msgstr "Équipement"
+
+msgid "Infrastructure Type"
+msgstr "Type d'aménagement"
+
+msgid "Infrastructure Types"
+msgstr "Types d'aménagement"
+
+msgid "Access mean"
+msgstr "Moyen d'accès"
+
+msgid "Access means"
+msgstr "Moyens d'accès"
+
+msgid "Infrastructure Condition"
+msgstr "Etat d'aménagement"
+
+msgid "Infrastructure Conditions"
+msgstr "Etats d'aménagement"
+
+msgid "Label"
+msgstr "Libellé"
+
+msgid "Maintenance difficulty levels"
+msgstr "Niveaux des interventions"
+
+msgid "Usage difficulty levels"
+msgstr "Niveaux des usagers"
+
+msgid "Reference, code, ..."
+msgstr "Référence, code, ..."
+
+msgid "Specificites"
+msgstr "Spécificités"
+
+msgid "Published"
+msgstr "Publié"
+
+msgid "Cities"
+msgstr "Communes"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Danger level of infrastructure maintenance"
+msgstr "Niveau de dangerosité des interventions d'entretien"
+
+msgid "Danger level of end users' infrastructure usage"
+msgstr "Niveau de dangerosité de l'aménagement pour les usagers"
+
+msgid "Accessibility"
+msgstr "Accessibilité"
+
+msgid "Conditions"
+msgstr "États"
+
+msgid "Infrastructures"
+msgstr "Aménagements"
+
+msgid "Published Infrastructures"
+msgstr "Aménagements publiés"
+
+msgid "An infrastructure type must be specified in the parser configuration."
+msgstr "Un type d'infrastructure doit être spécifié dans la configuration du parseur."
+
+msgid "New infrastructure geometry must be points"
+msgstr "Les nouvelles infrastructures doivent être des points"
+
+msgid "None"
+msgstr "Aucun(e)"
+
+msgid "Add a new infrastructure"
+msgstr "Ajouter un aménagement"

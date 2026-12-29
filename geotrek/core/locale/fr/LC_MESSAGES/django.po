@@ -1,0 +1,364 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-12 11:21+0000\n"
+"PO-Revision-Date: 2025-10-10 18:37+0000\n"
+"Last-Translator: J-E Castagnede <jean-etienne.castagnede@makina-corpus.com>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/core/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Geotrek configuration"
+msgstr "Configuration de Geotrek"
+
+msgid "Core"
+msgstr "Cœur"
+
+msgid "Topology is empty."
+msgstr "La topologie est vide."
+
+msgid "Topology is not valid."
+msgstr "La topologie n'est pas valide."
+
+#, python-format
+msgid "Topology %s does not exist."
+msgstr "La topologie %s n'existe pas."
+
+msgid "Linestring invalid snapping."
+msgstr "La ligne a un snapping invalide."
+
+msgid "Valid topology"
+msgstr "Topologie valide"
+
+msgid "Valid geometry"
+msgstr "Géometrie valide"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Comments"
+msgstr "Commentaires"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "Departure"
+msgstr "Départ"
+
+msgid "Arrival"
+msgstr "Arrivée"
+
+msgid "Certification labels"
+msgstr "Labellisations"
+
+msgid "Trail"
+msgstr "Sentier"
+
+msgid "Reverse path"
+msgstr "Inverser le tronçon"
+
+msgid "The path will be reversed once saved"
+msgstr "Le tronçon sera inversé une fois sauvegardé"
+
+msgid "Invalid snapped geometry."
+msgstr "La géométrie snappée est invalide."
+
+msgid "Geometry is not simple."
+msgstr "La géométrie est non simple."
+
+msgid "Geometry overlaps another."
+msgstr "La géométrie en superpose une autre."
+
+msgid "Geometry is not valid."
+msgstr "La géométrie n'est pas valide."
+
+msgid "Certifications"
+msgstr "Labellisations"
+
+#, python-format
+msgid "You need to add a network of paths before importing '%(model)s' objects"
+msgstr "Vous devez ajouter un réseau de tronçons avant d'importer des objets de type '%(model)s'"
+
+#, python-format
+msgid "Invalid geometry type: should be 'Point', not '%(geom_type)s'"
+msgstr "Type de géométrie invalide : le type doit être 'Point', pas '%(geom_type)s'"
+
+msgid "Cannot import object: geometry is None"
+msgstr "Impossible d'importer l'objet : la géométrie est None"
+
+#, python-format
+msgid "Could not parse geometry from value '%(value)s'"
+msgstr "Impossible de parser la géométrie à partir de la valeur '%(value)s'"
+
+msgid "Length 2D"
+msgstr "Longueur 2D"
+
+msgid "Validity"
+msgstr "Validité"
+
+msgid "Approved by manager"
+msgstr "Approuvé par le référent"
+
+msgid "Visible"
+msgstr "Visible"
+
+msgid "Shown in lists and maps"
+msgstr "Affiché dans les listes et sur les cartes"
+
+msgid "Official name"
+msgstr "Nom officiel"
+
+msgid "Remarks"
+msgstr "Remarques"
+
+msgid "Departure place"
+msgstr "Lieu de départ"
+
+msgid "Arrival place"
+msgstr "Lieu d'arrivée"
+
+msgid "Comfort"
+msgstr "Confort"
+
+msgid "Source"
+msgstr "Source"
+
+msgid "Maintenance stake"
+msgstr "Enjeu d'entretien"
+
+msgid "Usages"
+msgstr "Usages"
+
+msgid "Networks"
+msgstr "Réseaux"
+
+msgid "Draft"
+msgstr "Brouillon"
+
+msgid "2D Length"
+msgstr "Longueur 2D"
+
+#, python-format
+msgid "path %d"
+msgstr "tronçon %d"
+
+msgid "Path"
+msgstr "Tronçon"
+
+msgid "Paths"
+msgstr "Tronçons"
+
+#, python-brace-format
+msgid "{obj} has been set to draft"
+msgstr "{obj} a été mis en brouillon"
+
+msgid "You can't delete this path, some topologies are linked with this path"
+msgstr "Vous ne pouvez pas supprimer ce tronçon, des topologies sont liées à ce tronçon"
+
+msgid "None"
+msgstr "Aucun(e)"
+
+msgid "Trails"
+msgstr "Sentiers"
+
+msgid "Treks"
+msgstr "Itinéraires"
+
+msgid "Services"
+msgstr "Services"
+
+msgid "Pois"
+msgstr "POI"
+
+msgid "Signages"
+msgstr "Signalétiques"
+
+msgid "Infrastructures"
+msgstr "Aménagements"
+
+msgid "Interventions"
+msgstr "Interventions"
+
+msgid "Offset"
+msgstr "Décalage"
+
+msgid "Kind"
+msgstr "Type de topologie"
+
+msgid "Topology"
+msgstr "Topologie"
+
+msgid "Topologies"
+msgstr "Topologies"
+
+msgid "Start position"
+msgstr "Position de début"
+
+msgid "End position"
+msgstr "Position de fin"
+
+msgid "Order"
+msgstr "Ordre"
+
+msgid "Path aggregation"
+msgstr "Aggrégation de tronçons"
+
+msgid "Path aggregations"
+msgstr "Aggrégations de tronçons"
+
+msgid "Path source"
+msgstr "Source des tronçon"
+
+msgid "Path sources"
+msgstr "Sources des tronçons"
+
+msgid "Stake"
+msgstr "Enjeu"
+
+msgid "Maintenance stakes"
+msgstr "Enjeux d'entretien"
+
+msgid "Comforts"
+msgstr "Conforts"
+
+msgid "Usage"
+msgstr "Usage"
+
+msgid "Network"
+msgstr "Réseau"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Trail category"
+msgstr "Categorie de sentier"
+
+msgid "Trail categories"
+msgstr "Categories de sentier"
+
+msgid "Certification label"
+msgstr "Labellisation"
+
+msgid "Certification status"
+msgstr "Statut de labellisation"
+
+msgid "Certification statuses"
+msgstr "Statuts de labellisation"
+
+msgid "Certification"
+msgstr "Labellisation"
+
+msgid "Management"
+msgstr "Gestion"
+
+msgid "No information"
+msgstr "Pas d'information"
+
+msgid "Add a new trail"
+msgstr "Ajouter un sentier"
+
+#, python-format
+msgid "%(obj)s has changed state to draft. "
+msgstr "%(obj)s a été mis en brouillon. "
+
+#, python-format
+msgid "Do you really wish to delete <strong>%(object)s</strong> ?"
+msgstr "Voulez-vous réellement supprimer <strong>%(object)s</strong> ?"
+
+msgid "Yes, delete"
+msgstr "Oui, supprimer"
+
+msgid "No, back to list view"
+msgstr "Non, retour à la liste"
+
+msgid "Different topologies are linked with this path"
+msgstr "Différentes Topologies sont liées à ce tronçon"
+
+#, python-format
+msgid "You can't delete <strong>%(object)s</strong>, some topologies are linked with this path. Modify these topologies before deleting this path."
+msgstr "Vous ne pouvez pas supprimer <strong>%(object)s</strong>, des topologies sont liées à ce tronçon. Modifiez ces topologies avant de supprimer ce tronçon."
+
+msgid "No, back to edit view"
+msgstr "Non, retour à l'édition"
+
+msgid "GPX"
+msgstr "GPX"
+
+msgid "KML"
+msgstr "KML"
+
+msgid "Not validated"
+msgstr "Non validé"
+
+msgid "Draft mode"
+msgstr "Mode brouillon"
+
+msgid "Select two paths to merge them"
+msgstr "Sélectionner deux tronçons pour les fusionner"
+
+msgid "Are you sure you want to merge these paths ?"
+msgstr "Etes-vous certain de vouloir fusionner ces tronçons ?"
+
+msgid "Merge"
+msgstr "Fusionner"
+
+msgid "Merge paths"
+msgstr "Fusionner les tronçons"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Warning"
+msgstr "Attention"
+
+msgid "The marker was not dropped on a path."
+msgstr "Le marqueur n'a pas été déposé sur un tronçon."
+
+msgid "No routing found for this marker. Please move or delete it."
+msgstr "Aucun routage n'a été trouvé pour ce marqueur. Veuillez le déplacer ou le supprimer."
+
+msgid "No certification"
+msgstr "Aucune labellisation"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Remove"
+msgstr "Supprimer"
+
+msgid "This field is required."
+msgstr "Ce champ est requis."
+
+msgid "Access to the requested resource is restricted. You have been redirected."
+msgstr "L'accès à cette ressource est restreint. Vous avez été redirigé."
+
+msgid "path"
+msgstr "tronçon"
+
+msgid "You should select two paths"
+msgstr "Vous devez sélectionner 2 tronçons"
+
+msgid "You don't have the right to change these paths"
+msgstr "Vous n'avez pas le droit de modifier ces tronçons"
+
+msgid "You can't merge 1 draft path with 1 normal path"
+msgstr "Vous ne pouvez pas fusionner un tronçon en brouillon avec un tronçon normal"
+
+msgid "You can't merge 2 paths with a 3rd path in the intersection"
+msgstr "Vous ne pouvez pas fusionner deux tronçons qui intersectent un troisième tronçon"
+
+msgid "No matching points to merge paths found"
+msgstr "Aucun point de correspondance trouvé pour fusionner les tronçons"
+
+msgid "Paths merged successfully"
+msgstr "Les tronçons ont été fusionnés"

@@ -1,0 +1,758 @@
+# #-#-#-#-#  django.po (PACKAGE VERSION)  #-#-#-#-#
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 08:24+0000\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Spanish <https://weblate.makina-corpus.net/projects/geotrek-admin/common/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "content type"
+msgstr ""
+
+msgid "Linked content"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Related to"
+msgstr ""
+
+msgid "Common"
+msgstr ""
+
+msgid "min"
+msgstr ""
+
+msgid "max"
+msgstr ""
+
+msgid "This field is required to publish object."
+msgstr ""
+
+msgid "This field is required to review object."
+msgstr ""
+
+#, python-format
+msgid "Fields are missing to publish or review object: %(fields)s"
+msgstr ""
+
+#, python-brace-format
+msgid "Please select a choice related to all structures (without brackets) or related to the structure {struc} (in brackets)"
+msgstr ""
+
+msgid "Data to import from network"
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Data to import from Suricate"
+msgstr ""
+
+msgid "File"
+msgstr ""
+
+msgid "Encoding"
+msgstr ""
+
+msgid "Try another encoding if special caracters are malformed. (ex: CP1252)"
+msgstr ""
+
+msgid "Data to import from local file"
+msgstr ""
+
+msgid "Overview of the tricky passage"
+msgstr ""
+
+msgid "Submit attachment"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Update attachment"
+msgstr ""
+
+msgid "The uploaded file is too large"
+msgstr ""
+
+msgid "The uploaded file is not wide enough"
+msgstr ""
+
+msgid "The uploaded file is not tall enough"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Geotrek-rando"
+msgstr ""
+
+msgid "Geotrek is a web app allowing you to prepare your next trekking trip !"
+msgstr ""
+
+msgid "Is in the midst of the park"
+msgstr ""
+
+msgid "The national park is an unrestricted natural area but subjected to regulations which must be known by all visitors."
+msgstr ""
+
+msgid "Merge"
+msgstr ""
+
+msgid "Insertion date"
+msgstr "Fecha de inserción"
+
+msgid "Update date"
+msgstr "Fecha de modificación"
+
+msgid "Deleted"
+msgstr "Suprimido"
+
+msgid "Thumbnail"
+msgstr "Miniatura"
+
+msgid "None"
+msgstr "Ninguno (a)"
+
+msgid "Published"
+msgstr "Publicado"
+
+msgid "Visible on Geotrek-rando"
+msgstr "En línea"
+
+msgid "Publication date"
+msgstr ""
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Public name (Change carefully)"
+msgstr "Nombre público (cuidado si cambio)"
+
+msgid "Waiting for publication"
+msgstr ""
+
+#, python-brace-format
+msgid "{obj} need a review"
+msgstr ""
+
+msgid "Pictogram"
+msgstr "Pictograma"
+
+msgid "Provider"
+msgstr ""
+
+msgid "External id"
+msgstr ""
+
+msgid "Access is restricted because not all selected items belong to your structure. Use the structure filter to select only authorized items."
+msgstr ""
+
+msgid "Attachment license"
+msgstr ""
+
+msgid "Attachment licenses"
+msgstr ""
+
+msgid "Slope"
+msgstr ""
+
+msgid "Width"
+msgstr ""
+
+msgid "Signage"
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information accessibility"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Creator"
+msgstr ""
+
+msgid "User that uploaded"
+msgstr ""
+
+msgid "Author"
+msgstr ""
+
+msgid "Original creator"
+msgstr ""
+
+msgid "Filename"
+msgstr ""
+
+msgid "Renames the file"
+msgstr ""
+
+msgid "Legend"
+msgstr ""
+
+msgid "Details displayed"
+msgstr ""
+
+msgid "Attachment accessibility"
+msgstr ""
+
+msgid "Attachments accessibility"
+msgstr ""
+
+msgid "Organism"
+msgstr "Organismo"
+
+msgid "Organisms"
+msgstr "Organismos"
+
+msgid "Cirkwi tag"
+msgstr ""
+
+msgid "Theme"
+msgstr "Tematica"
+
+msgid "Themes"
+msgstr "Temática"
+
+msgid "Website"
+msgstr ""
+
+msgid "Record source"
+msgstr ""
+
+msgid "Record sources"
+msgstr ""
+
+msgid "Used for sync"
+msgstr ""
+
+msgid "Title Rando"
+msgstr ""
+
+msgid "Title on Geotrek-rando"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Description on Geotrek-rando"
+msgstr ""
+
+msgid "Target portal"
+msgstr ""
+
+msgid "Target portals"
+msgstr ""
+
+msgid "Reservation system"
+msgstr ""
+
+msgid "Reservation systems"
+msgstr ""
+
+msgid "Advice"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Show this label as a filter in public portal"
+msgstr ""
+
+msgid "Label"
+msgstr "Sello de calidad"
+
+msgid "Labels"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Within a practice. Alphabetical order if blank"
+msgstr ""
+
+msgid "Alphabetical order if blank"
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "Annotations"
+msgstr ""
+
+msgid "Title for this view point"
+msgstr ""
+
+msgid "Details about this view"
+msgstr ""
+
+msgid "HD View"
+msgstr ""
+
+msgid "HD Views"
+msgstr ""
+
+msgid "Annotation category"
+msgstr ""
+
+msgid "Annotation categories"
+msgstr ""
+
+msgid "Access mean"
+msgstr ""
+
+msgid "Access means"
+msgstr ""
+
+msgid "Link template"
+msgstr ""
+
+msgid "HTML template for external source links"
+msgstr ""
+
+msgid "Providers"
+msgstr ""
+
+msgid "Setting PARSER_NUMBER_OF_TRIES must be a strictly positive integer."
+msgstr ""
+
+#, python-format
+msgid "Line %(line)s"
+msgstr ""
+
+#, python-brace-format
+msgid "Missing {required}field '{src}'"
+msgstr ""
+
+#, python-brace-format
+msgid "Destination field '{dst}' not in natural keys configuration"
+msgstr ""
+
+#, python-format
+msgid "Null value not allowed for field '%(src)s'"
+msgstr ""
+
+#, python-format
+msgid "Blank value not allowed for field '%(src)s'"
+msgstr ""
+
+#, python-brace-format
+msgid "Eid field '{eid_dst}' missing in parser configuration"
+msgstr ""
+
+#, python-brace-format
+msgid "Missing id field '{eid_src}'"
+msgstr ""
+
+#, python-brace-format
+msgid "Bad value '{eid_val}' for field '{eid_src}'. No object with this identifier"
+msgstr ""
+
+#, python-brace-format
+msgid "Bad value '{eid_val}' for field '{eid_src}'. Multiple objects with this identifier"
+msgstr ""
+
+#, python-brace-format
+msgid "Bad ownership '{structure}' for object '{eid_val}'."
+msgstr ""
+
+#, python-brace-format
+msgid "Bad value '{val}' for field {src}. Should contain {values}"
+msgstr ""
+
+#, python-brace-format
+msgid "Bad value '{val}' for field {src}. Should be in {values}"
+msgstr ""
+
+#, python-brace-format
+msgid "{model} '{val}' did not exist in Geotrek-admin and was automatically created"
+msgstr ""
+
+#, python-brace-format
+msgid "{model} '{val}' does not exists in Geotrek-admin. Please add it"
+msgstr ""
+
+msgid "Filename or url is required"
+msgstr ""
+
+#, python-brace-format
+msgid "File does not exists at: {filename}"
+msgstr ""
+
+#, python-format
+msgid "%(error_name)s: %(error_msg)s"
+msgstr ""
+
+#, python-format
+msgid "Failed to fetch %(url)s. %(error)s"
+msgstr ""
+
+#, python-format
+msgid "Failed to fetch %(url)s after %(try_get)s attempt(s)."
+msgstr ""
+
+#, python-brace-format
+msgid "Failed to download {url}. HTTP status code {status_code}"
+msgstr ""
+
+msgid "The file conversion failed. The file should have CSV, ODS, XLS or XLSX format"
+msgstr ""
+
+msgid "The file should have CSV, ODS, XLS or XLSX format"
+msgstr ""
+
+msgid "Attachments"
+msgstr ""
+
+#, python-brace-format
+msgid "FileType '{name}' does not exists in Geotrek-admin. Please add it"
+msgstr ""
+
+#, python-format
+msgid "Failed to load attachment: %(e)s"
+msgstr ""
+
+#, python-format
+msgid "%(class)s #%(pk)s - %(url)s: downloaded file is too large"
+msgstr ""
+
+#, python-format, python-brace-format
+msgid "%(class)s #%(pk)s - {url}: downloaded file is not wide enough"
+msgstr ""
+
+#, python-format
+msgid "%(class)s #%(pk)s - %(url)s : downloaded file is not tall enough"
+msgstr ""
+
+#, python-format
+msgid "Invalid attachment file %(url)s for %(class)s #%(pk)s: File type '%(ext)s' is not allowed."
+msgstr ""
+
+#, python-format
+msgid "Invalid attachment file %(url)s for %(class)s #%(pk)s: File mime type '%(mimetype)s' is not allowed for %(ext)s."
+msgstr ""
+
+#, python-format
+msgid "File does not exists at: %(filename)s"
+msgstr ""
+
+#, python-format
+msgid "Model %(model)s"
+msgstr ""
+
+msgid "Geotrek-admin"
+msgstr ""
+
+#, python-format
+msgid "Source '%(name)s' did not exist in Geotrek-admin and was automatically created"
+msgstr ""
+
+#, python-brace-format
+msgid "Failed to download '{url}'"
+msgstr ""
+
+#, python-format
+msgid "File type '%(ext)s' not allowed"
+msgstr ""
+
+#, python-format
+msgid "File mime type '%(mimetype)s' is not allowed for %(ext)s."
+msgstr ""
+
+msgid "Decompressed Data Too Large"
+msgstr ""
+
+msgid "Import from web."
+msgstr ""
+
+msgid "Photos to illustrate information related to the accessibility of treks."
+msgstr ""
+
+msgid "Photos accessibility"
+msgstr ""
+
+msgid "You are not allowed to modify attachments on this object, this object is not from the same structure."
+msgstr ""
+
+msgid "Accessibility type"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "No file attached for accessibility"
+msgstr ""
+
+msgid "You are not allowed to see attachments."
+msgstr ""
+
+msgid " Confirm file deletion"
+msgstr ""
+
+#, python-brace-format
+msgid "Are you sure to delete this file {file} ?"
+msgstr ""
+
+msgid "Paths"
+msgstr "Tramos"
+
+msgid "Tiles"
+msgstr ""
+
+msgid "DEM"
+msgstr ""
+
+msgid "Viewport (WGS84)"
+msgstr ""
+
+msgid "Mouse"
+msgstr ""
+
+msgid "Imports"
+msgstr ""
+
+msgid "Sync. GTM"
+msgstr ""
+
+msgid "External identifiers"
+msgstr ""
+
+msgid "Second external id"
+msgstr ""
+
+msgid "Publication Infos"
+msgstr ""
+
+msgid "Draft"
+msgstr ""
+
+msgid "Track infos"
+msgstr ""
+
+msgid "Rectangle"
+msgstr ""
+
+msgid "Square"
+msgstr ""
+
+msgid "Circle"
+msgstr ""
+
+msgid "Polygon"
+msgstr ""
+
+msgid "Point"
+msgstr ""
+
+msgid "Line"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Properties"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Annotate"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Full history"
+msgstr ""
+
+msgid "Add very high resolution images that will be automatically tiled and add annotations on it (points, lines, polygons and text)"
+msgstr ""
+
+msgid "Add a new HD view"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "You are not allowed to see HD views."
+msgstr ""
+
+msgid "Decoding error. Please check encoding and use only ASCII in file names."
+msgstr ""
+
+msgid "No parser available."
+msgstr ""
+
+msgid "Display report"
+msgstr ""
+
+#, python-format
+msgid "%(n)s/%(nb_lines)s line imported."
+msgid_plural "%(n)s/%(nb_lines)s lines imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "%(n)s record created."
+msgid_plural "%(n)s records created."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "%(n)s record updated."
+msgid_plural "%(n)s records updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "%(n)s record deleted."
+msgid_plural "%(n)s records deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "%(n)s record unmodified."
+msgid_plural "%(n)s records unmodified."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "%(n)s warning:"
+msgid_plural "%(n)s warnings:"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Object is published but"
+msgstr ""
+
+msgid "looks incomplete;"
+msgstr "parece incompleto;"
+
+msgid "these fields should be completed:"
+msgstr ""
+
+msgid "has invalid geometry;"
+msgstr "tiene una geometría invalida;"
+
+#, python-format
+msgid "%(obj)s has changed state, it needs a review to be published. "
+msgstr ""
+
+#, python-format
+msgid "%(nb)s days"
+msgstr ""
+
+#, python-format
+msgid "%s day"
+msgstr ""
+
+#, python-format
+msgid "%s days"
+msgstr ""
+
+#, python-format
+msgid "%(hour)s h %(min)s"
+msgstr ""
+
+#, python-format
+msgid "%(hour)s h"
+msgstr ""
+
+#, python-format
+msgid "%s min"
+msgstr ""
+
+msgid "Topology is not valid."
+msgstr "La topología no está valida"
+
+msgid "Invalid geometry value."
+msgstr ""
+
+msgctxt "North"
+msgid "N"
+msgstr ""
+
+msgctxt "South"
+msgid "S"
+msgstr ""
+
+msgctxt "East"
+msgid "E"
+msgstr ""
+
+msgctxt "West"
+msgid "W"
+msgstr ""
+
+msgid "Feature geometry cannot be converted to a single continuous LineString feature"
+msgstr ""
+
+msgid "Geometries from various features cannot be converted to a single continuous LineString feature"
+msgstr ""
+
+#, python-format
+msgid "Incorrect syntax: %(error)s"
+msgstr ""
+
+msgid "Reports"
+msgstr ""
+
+#, python-format
+msgid "Add attachment %s"
+msgstr ""
+
+msgid "Your attachment was uploaded."
+msgstr ""
+
+#, python-format
+msgid "Update attachment %s"
+msgstr ""
+
+msgid "Your attachment was updated."
+msgstr ""
+
+#, python-format
+msgid "Remove attachment %s"
+msgstr ""
+
+msgid "Your attachment was deleted."
+msgstr ""
+
+msgid "You are not allowed to delete this attachment."
+msgstr ""

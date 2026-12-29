@@ -1,0 +1,56 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-02 16:48+0200\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/authent/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Authent"
+msgstr "Authentification"
+
+msgid "Access to the requested resource is restricted by structure. You have been redirected."
+msgstr "L'accès à cette ressource est restreint par structure. Vous avez été redirigé."
+
+msgid "Nom"
+msgstr "Name"
+
+msgid "Structure"
+msgstr "Structure"
+
+msgid "Structures"
+msgstr "Structures"
+
+msgid "Can bypass structure"
+msgstr "Peut contourner la structure"
+
+msgid "Related structure"
+msgstr "Structure liée"
+
+msgid "Related structures"
+msgstr "Structure liée"
+
+msgid "Extended username"
+msgstr "Dénomination complète"
+
+msgid "User's profile"
+msgstr "Profil utilisateur"
+
+msgid "User's profiles"
+msgstr "Profils utilisateur"
+
+#, python-format
+msgid "Profile for %s"
+msgstr "Profil de l'utilisateur %s"

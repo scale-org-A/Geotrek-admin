@@ -1,0 +1,133 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-09 11:30+0100\n"
+"PO-Revision-Date: 2025-10-10 18:37+0000\n"
+"Last-Translator: J-E Castagnede <jean-etienne.castagnede@makina-corpus.com>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/land/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Land"
+msgstr "Statuts"
+
+msgid "Land edge"
+msgstr "Type foncier"
+
+msgid "Physical edge"
+msgstr "Type de voie"
+
+msgid "Circulation type"
+msgstr "Type de circulation"
+
+msgid "Circulation edge"
+msgstr "Circulation"
+
+msgid "Competence edge"
+msgstr "Compétence sentiers"
+
+msgid "Signage management edge"
+msgstr "Gestionnaire signalétique"
+
+msgid "Work management edge"
+msgstr "Gestionnaire travaux"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Statuses"
+msgstr "Statuts"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Physical type"
+msgstr "Type de voie"
+
+msgid "Physical types"
+msgstr "Types de voie"
+
+msgid "External id"
+msgstr "ID externe"
+
+msgid "Physical edges"
+msgstr "Types de voie"
+
+msgid "Right of way"
+msgstr "Droit de passage"
+
+msgid "Land type"
+msgstr "Type foncier"
+
+msgid "Land types"
+msgstr "Types fonciers"
+
+msgid "Owner"
+msgstr "Propriétaire"
+
+msgid "Agreement"
+msgstr "Conventionné"
+
+msgid "Land edges"
+msgstr "Types fonciers"
+
+msgid "Organism"
+msgstr "Organisme"
+
+msgid "Competence edges"
+msgstr "Compétences sentiers"
+
+msgid "Work management edges"
+msgstr "Gestionnaires travaux"
+
+msgid "Signage management edges"
+msgstr "Gestionnaires signalétique"
+
+msgid "Circulation types"
+msgstr "Types de circulation"
+
+msgid "Authorization type"
+msgstr "Type d'autorisation"
+
+msgid "Authorization types"
+msgstr "Types d'autorisation"
+
+msgid "Circulation edges"
+msgstr "Circulations"
+
+msgid "Add a new land edge"
+msgstr "Ajouter un type foncier"
+
+msgid "Add a new physical edge"
+msgstr "Ajouter un type de voie"
+
+msgid "Add a new competence edge"
+msgstr "Ajouter une compétence sentier"
+
+msgid "Add a new work management edge"
+msgstr "Ajouter un gestionnaire travaux"
+
+msgid "Add a new signage management edge"
+msgstr "Ajouter un gestionnaire signalétique"
+
+msgid "Add a new circulation edge"
+msgstr "Ajouter une nouvelle circulation"
+
+msgid "Competence"
+msgstr "Compétence"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"

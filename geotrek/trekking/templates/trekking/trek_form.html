@@ -1,0 +1,56 @@
+{% extends "mapentity/mapentity_form.html" %}
+
+{% load i18n static %}
+
+{% block extrabody %}
+    {{ block.super }}
+    <script type="text/javascript" src="{% static "common/js/form.js" %}"></script>
+    <script type="text/javascript" src="{% static "common/js/ordered_children_select2.js" %}"></script>
+    <script type="text/javascript">
+        MapEntity.i18n['Add a point of reference'] = "{% trans "Add a point of reference" %}";
+        MapEntity.i18n['Move points of reference'] = "{% trans "Move points of reference" %}";
+        MapEntity.i18n['Delete a point of reference'] = "{% trans "Delete a point of reference" %}";
+        MapEntity.i18n['Set the parking location'] = "{% trans "Set the parking location" %}";
+        MapEntity.i18n['Move the parking location'] = "{% trans "Move the parking location" %}";
+        MapEntity.i18n['Delete the parking location'] = "{% trans "Delete the parking location" %}";
+
+        $(document).ready(function() {
+            // TODO: do this with crispyforms !
+            $("fieldset.formset").detach().appendTo('#mainform fieldset');
+
+            $('.form-row.inline').formset({
+                keepFieldValues: "[name='csrfmiddlewaretoken']",
+                addCssClass: 'btn btn-success add-row',
+                deleteCssClass: 'delete-row',
+                addText: '{% trans "Add relation" %}',
+                deleteText: '{% trans "Remove" %}'
+            });
+
+            /* Show advanced tab if error in there */
+            if ($('.tab-content #advanced .error').length > 0) {
+                $('#tab-advanced').find('a').addClass('error').click();
+            }
+
+            // Tab changed
+            $('.nav-tabs a').on('shown', function (e) {
+                // Recompute scrollable panels
+                $(window).trigger('resize');
+            });
+
+            // Insert service buttons
+            $('.servicetype').click(function(e) {
+                var url = $(this).data('url');
+                var name = $(this).data('name');
+                var id = $('div[id^="description_"]:not([id*="teaser"]):visible textarea').attr('id');
+                tinymce.get(id).execCommand('mceInsertContent', false, '<img src="' + url + '" alt="' + name + '" />');
+                return false;
+            });
+        });
+
+        $(document).ready(function() {
+            if (window.initOrderedChildrenSelect2) {
+                window.initOrderedChildrenSelect2('#id_children', '#id_hidden_ordered_children', '#mainform');
+            }
+        });
+    </script>
+{% endblock extrabody %}

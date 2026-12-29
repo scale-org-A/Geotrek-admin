@@ -1,0 +1,16 @@
+{% extends "common/common_detail.html" %}
+{% load i18n static mapentity_tags %}
+
+
+{% block download %}
+    {{ block.super }}
+    <a class="dropdown-item" href="{% url 'tourism:touristicevent_printable' LANGUAGE_CODE object.pk object.slug %}" title="{% trans "Public print" %}" target="_blank">
+        <i class="bi bi-file-pdf text-danger"></i> {% trans "Print" %}
+    </a>
+{% endblock download %}
+
+
+{% block detailspanel %}
+    {% include "common/publishable_completeness_fragment.html" %}
+    {{ block.super }}
+{% endblock detailspanel %}

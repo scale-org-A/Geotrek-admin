@@ -1,0 +1,13 @@
+env
+var
+build
+geotrek.egg-info
+node_modules
+.github
+.githooks
+dpkg
+__pycache__
+*.pyc
+*.pyo
+*.orig
+tests

@@ -1,0 +1,33 @@
+#!/usr/bin/make -f
+
+export DH_VIRTUALENV_INSTALL_ROOT=/opt
+export DH_UPGRADE_WHEEL
+export DH_UPGRADE_SETUPTOOLS
+
+%:
+	dh $@
+
+override_dh_installinit:
+	dh_installinit --name=geotrek debian/geotrek.service
+	dh_installinit --name=geotrek-ui debian/geotrek-ui.service
+	dh_installinit --name=geotrek-api debian/geotrek-api.service
+	dh_installinit --name=geotrek-celery debian/geotrek-celery.service
+	dh_installinit --name=geotrek-celery-beat debian/geotrek-celery-beat.service
+
+override_dh_systemd_enable:
+	dh_systemd_enable --name=geotrek debian/geotrek.service
+	dh_systemd_enable --name=geotrek-ui debian/geotrek-ui.service
+	dh_systemd_enable --name=geotrek-api debian/geotrek-api.service
+	dh_systemd_enable --name=geotrek-celery debian/geotrek-celery.service
+	dh_systemd_enable --name=geotrek-celery-beat debian/geotrek-celery-beat.service
+
+override_dh_systemd_start:
+	dh_systemd_start --name=geotrek debian/geotrek.service
+
+.PHONY: override_dh_strip override_dh_shlibdeps
+
+override_dh_strip:
+	dh_strip --exclude=/site-packages/
+
+override_dh_shlibdeps:
+	dh_shlibdeps --exclude=/site-packages/

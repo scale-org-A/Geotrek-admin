@@ -1,0 +1,139 @@
+[
+    {
+        "pk": 4,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Sans trace"
+        }
+    },
+    {
+        "pk": 5,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Draille"
+        }
+    },
+    {
+        "pk": 6,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Sente 40 cm"
+        }
+    },
+    {
+        "pk": 7,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Sentier 80cm"
+        }
+    },
+    {
+        "pk": 8,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Piste 1.2 m"
+        }
+    },
+    {
+        "pk": 9,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Piste 2.5 m"
+        }
+    },
+    {
+        "pk": 10,
+        "model": "land.physicaltype",
+        "fields": {
+            "name": "Route goudronn\u00e9e"
+        }
+    },
+    {
+        "pk": 3,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Route nationale"
+        }
+    },
+    {
+        "pk": 4,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Route d\u00e9partementale"
+        }
+    },
+    {
+        "pk": 5,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Voie communale"
+        }
+    },
+    {
+        "pk": 6,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin rural"
+        }
+    },
+    {
+        "pk": 7,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin domanial"
+        }
+    },
+    {
+        "pk": 8,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin d'exploitation foresti\u00e8re"
+        }
+    },
+    {
+        "pk": 9,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin priv\u00e9 "
+        }
+    },
+    {
+        "pk": 10,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin priv\u00e9 servitude"
+        }
+    },
+    {
+        "pk": 11,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin priv\u00e9 convention PDIPR"
+        }
+    },
+    {
+        "pk": 12,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Chemin d'exploitation"
+        }
+    },
+    {
+        "pk": 13,
+        "model": "land.landtype",
+        "fields": {
+            "right_of_way": false,
+            "name": "Servitude DFCI"
+        }
+    }
+]

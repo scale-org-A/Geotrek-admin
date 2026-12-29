@@ -1,0 +1,234 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-09 11:17+0000\n"
+"PO-Revision-Date: 2025-10-22 09:01+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Spanish <https://weblate.makina-corpus.net/projects/geotrek-admin/zoning/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Publish (visible on Geotrek-rando)"
+msgstr ""
+
+msgid "Unpublish (hidden on Geotrek-rando)"
+msgstr ""
+
+msgid "If left empty, the code of the nearest parent that has one is used."
+msgstr ""
+
+msgid "If left empty, the pictogram of the nearest parent that has one is used."
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Level 1 is considered the highest vigilance level."
+msgstr ""
+
+msgid "Zoning"
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid "District"
+msgstr ""
+
+msgid "Restricted area type"
+msgstr ""
+
+msgid "Restricted area"
+msgstr ""
+
+msgid "Vigilance area type"
+msgstr ""
+
+msgid "Vigilance area impracticable"
+msgstr ""
+
+msgid "Vigilance area"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "Vigilance level"
+msgstr ""
+
+msgid "After"
+msgstr ""
+
+msgid "Before"
+msgstr ""
+
+msgid "Ongoing period"
+msgstr ""
+
+msgid "Active today"
+msgstr ""
+
+msgid "All week"
+msgstr ""
+
+msgid "Active days"
+msgstr ""
+
+msgid "Days of the week when the vigilance area is active. Empty equals all week."
+msgstr ""
+
+msgid "Periods"
+msgstr ""
+
+msgid "Restricted areas"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Visible on Geotrek-rando"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Cities"
+msgstr ""
+
+msgid "Districts"
+msgstr ""
+
+msgid "Vigilance area types"
+msgstr ""
+
+msgid "Level"
+msgstr ""
+
+msgid "Vigilance levels"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Impracticable"
+msgstr ""
+
+msgid "Tick this box if the terrain is impracticable due to the vigilance."
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Practical information"
+msgstr ""
+
+msgid "External information URL"
+msgstr ""
+
+msgid "Portals"
+msgstr ""
+
+msgid "Public information distribution portals. Leave blank to distribute to all portals, without distinction."
+msgstr ""
+
+msgid "Sources"
+msgstr ""
+
+msgid "Private comment (not published)"
+msgstr ""
+
+msgid "Always active"
+msgstr ""
+
+msgid "Vigilance areas"
+msgstr ""
+
+msgid "Start date"
+msgstr ""
+
+msgid "End date"
+msgstr ""
+
+msgid "Annual recurrence"
+msgstr ""
+
+msgid "Start date is after end date"
+msgstr ""
+
+#, python-format
+msgid "From %s to %s"
+msgstr ""
+
+#, python-format
+msgid "From %s"
+msgstr ""
+
+#, python-format
+msgid " - days %s"
+msgstr ""
+
+msgid " (annual)"
+msgstr ""
+
+msgid "Vigilance area period"
+msgstr ""
+
+msgid "Vigilance area periods"
+msgstr ""
+
+#, python-format
+msgid "Invalid geometry for field '%(src)s'"
+msgstr ""
+
+#, python-format
+msgid "Invalid geometry type for field '%(src)s'. Should be (Multi)Polygon, not %(geom_type)s"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Thumbnail"
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "Every days"
+msgstr ""
+
+msgid "This area is always active"
+msgstr ""
+
+msgid "Add a new period"
+msgstr ""
+
+msgid "Delete this period"
+msgstr ""
+
+msgid "Practicable"
+msgstr ""
+
+msgid "start date and end date of the period must be configured"
+msgstr ""
+
+msgid "Date must have format YYYY-MM-DD"
+msgstr ""

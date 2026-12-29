@@ -1,0 +1,86 @@
+{% extends "common/common_detail.html" %}
+{% load i18n signage_tags mapentity_tags signage_tags %}
+
+{% block detailspanel %}
+    {% direction_on_lines_enabled as is_direction_on_lines_enabled %}
+    <table class="table-striped table-bordered table">
+        <tr>
+            <th>{% trans "Code" %}</th>
+            <td>{{ object }}</td>
+        </tr>
+        <tr>
+            <th>{% trans "Signage" %}</th>
+            <td><a href="{% url 'signage:signage_detail' pk=object.signage.pk %}">
+                        {{ object.signage }}
+                    </a></td>
+        </tr>
+        <tr>
+            <th>{{ object|verbose:"number" }}</th>
+            <td>{{ object.number }}</td>
+        </tr>
+        <tr>
+            <th>{{ object|verbose:"type" }}</th>
+            <td>{{ object.type }}</td>
+        </tr>
+        {% if not is_direction_on_lines_enabled %}
+        <tr>
+            <th>{{ object|verbose:"direction" }}</th>
+            <td>{{ object.direction }}</td>
+        </tr>
+        {% endif %}
+        <tr>
+            <th>{{ object|verbose:"conditions" }}</th>
+            <td>{% for condition in object.conditions.all %}
+                {% if not forloop.last %}
+                    <span>{{ condition.label }},<span>
+                {% else %}
+                    <span>{{ condition.label }}<span>
+                {% endif %}
+            {% endfor %}
+        </td>
+        </tr>
+        <tr>
+            <th>{{ object|verbose:"color" }}</th>
+            <td>{% if object.color %}{{ object.color }}{% else %}<span class="none">{% trans "None" %}</span>{% endif %}</td>
+        </tr>
+        <tr>
+            <th>{{ object.signage|verbose:"structure" }}</th>
+            <td>{% if object.structure %}{{ object.structure }}{% else %}<span class="none">{% trans "None" %}</span>{% endif %}</td>
+        </tr>
+    </table>
+    {% lines_enabled as is_lines_enabled %}
+    {% if is_lines_enabled %}
+        <h3>{% trans "Lines" %}</h3>
+        <table class="table blades">
+            <!-- TODO: with order-lines -->
+            {% if object.order_lines.exists %}
+                <tr>
+                    <th>{% trans "Code" %}</th>
+                    {% if is_direction_on_lines_enabled %}<th>{% trans "Direction" %}</th>{% endif %}
+                    <th>{% trans "Text" %}</th>
+                    <th>{% trans "Picto" %}</th>
+                    <th>{% trans "Distance" %}</th>
+                    <th>{% trans "Time" context "duration" %}</th>
+                </tr>
+            {% endif %}
+            {% for line in object.order_lines.all %}
+                <tr>
+                    <td>{{ line }}</td>
+                    {% if is_direction_on_lines_enabled %}<td>{{ line.direction }}</td>{% endif %}
+                    <td>{{ line.text }}</td>
+                    <td>
+                        {% for pictogram in line.pictograms.all %}
+                            {{ pictogram.code|default_if_none:"" }} -
+                            {{ pictogram.label|default_if_none:"" }} -
+                            {{ pictogram.description|default_if_none:"" }}
+                            <br>
+                        {% endfor %}
+                    </td>
+                    <td>{{ line.distance_pretty }}</td>
+                    <td>{{ line.time_pretty }}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    {% endif %}
+    {{ block.super }}
+{% endblock detailspanel %}

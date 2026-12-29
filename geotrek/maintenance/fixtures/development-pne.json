@@ -1,0 +1,75 @@
+[
+    {
+        "pk": 1,
+        "model": "maintenance.contractor",
+        "fields": {
+            "structure": 1,
+            "contractor": "Le Gabion"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "maintenance.contractor",
+        "fields": {
+            "structure": 1,
+            "contractor": "les amis du canal"
+        }
+    },
+    {
+        "pk": 3,
+        "model": "maintenance.contractor",
+        "fields": {
+            "structure": 1,
+            "contractor": "entreprise toto"
+        }
+    },
+    {
+        "pk": 4,
+        "model": "maintenance.contractor",
+        "fields": {
+            "structure": 1,
+            "contractor": "entreprise titi"
+        }
+    },
+    {
+        "pk": 5,
+        "model": "maintenance.contractor",
+        "fields": {
+            "structure": 1,
+            "contractor": "entreprise tutu"
+        }
+    },
+
+    {
+        "pk": 1,
+        "model": "maintenance.projecttype",
+        "fields": {
+            "structure": 1,
+            "type": "Type projet 1"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "maintenance.projecttype",
+        "fields": {
+            "structure": 1,
+            "type": "Type projet 2"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "maintenance.projectdomain",
+        "fields": {
+            "structure": 1,
+            "domain": "Domaine projet 1"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "maintenance.projectdomain",
+        "fields": {
+            "structure": 1,
+            "domain": "Domaine projet 1"
+        }
+    }
+]

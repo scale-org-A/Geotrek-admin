@@ -1,0 +1,221 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-04 17:24+0000\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: J-E Castagnede <jean-etienne.castagnede@makina-corpus.com>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/sensitivity/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Sensitivity"
+msgstr "Sensibilité"
+
+msgctxt "Singular"
+msgid "Species"
+msgstr "Espèce"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Elevation"
+msgstr "Altitude"
+
+msgid "Pictogram"
+msgstr "Pictogramme"
+
+msgid "January"
+msgstr "Janvier"
+
+msgid "February"
+msgstr "Février"
+
+msgid "March"
+msgstr "Mars"
+
+msgid "April"
+msgstr "Avril"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "June"
+msgstr "Juin"
+
+msgid "July"
+msgstr "Juillet"
+
+msgid "August"
+msgstr "Août"
+
+msgid "September"
+msgstr "Septembre"
+
+msgid "October"
+msgstr "Octobre"
+
+msgid "November"
+msgstr "Novembre"
+
+msgid "Decembre"
+msgstr "Décembre"
+
+msgid "Sport practices"
+msgstr "Pratiques sportives"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Rule"
+msgstr "Règle"
+
+msgid "Rules"
+msgstr "Règles"
+
+msgid "Sport practice"
+msgstr "Pratique sportive"
+
+msgid "Regulatory"
+msgstr "Réglementaire"
+
+msgid "Bubble radius"
+msgstr "Rayon de la bulle"
+
+msgid "meters"
+msgstr "mètres"
+
+msgid "External id"
+msgstr "ID externe"
+
+msgid "Species"
+msgstr "Espèces"
+
+msgid "Species or regulatory area"
+msgstr "Espèce ou zone réglementaire"
+
+msgid "Published"
+msgstr "Publiée"
+
+msgid "Visible on Geotrek-rando"
+msgstr "Visible sur Geotrek-rando"
+
+msgid "Publication date"
+msgstr "Date de publication"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Sensitive area"
+msgstr "Zone de sensibilité"
+
+msgid "Sensitive areas"
+msgstr "Zones sensibles"
+
+msgid "Radius"
+msgstr "Rayon"
+
+msgid "Period"
+msgstr "Période"
+
+msgid "Practices"
+msgstr "Pratiques"
+
+msgid "Published sensitive areas"
+msgstr "Zones sensibles publiées"
+
+msgid "Trails"
+msgstr "Sentiers"
+
+msgid "Infrastructures"
+msgstr "Aménagements"
+
+msgid "Signages"
+msgstr "Signalétiques"
+
+msgid "Interventions"
+msgstr "Interventions"
+
+msgid "Physical edges"
+msgstr "Types de voie"
+
+msgid "Land edges"
+msgstr "Types fonciers"
+
+msgid "Competence edges"
+msgstr "Compétences sentiers"
+
+msgid "Work management edges"
+msgstr "Gestionnaires travaux"
+
+msgid "Signage management edges"
+msgstr "Gestionnaires signalétique"
+
+msgid "Circulation edges"
+msgstr "Circulations"
+
+msgid "POIs"
+msgstr "POIs"
+
+msgid "Treks"
+msgstr "Itinéraires"
+
+msgid "Services"
+msgstr "Services"
+
+msgid "Dives"
+msgstr "Plongées"
+
+msgid "Published dives"
+msgstr "Plongées publiées"
+
+msgid "Touristic contents"
+msgstr "Contenus touristiques"
+
+msgid "Published touristic contents"
+msgstr "Contenus touristiques publiés"
+
+msgid "Touristic events"
+msgstr "Évènements touristiques"
+
+msgid "Published touristic events"
+msgstr "Évènements touristiques publiées"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Species area"
+msgstr "Zone espèces"
+
+msgid "Regulatory area"
+msgstr "Zone réglementaire"
+
+msgid "Add a sensitive area (Species)"
+msgstr "Ajouter une zone espèces"
+
+msgid "Invalid geometry value."
+msgstr "Valeur de géométrie invalide."
+
+msgid "This is not an aerial area"
+msgstr "Ce n'est pas une zone à enjeux aériens"

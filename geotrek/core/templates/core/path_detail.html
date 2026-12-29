@@ -1,0 +1,27 @@
+{% extends "common/common_detail.html" %}
+{% load i18n static mapentity_tags %}
+
+{% block download %}
+    {{ block.super }}
+    <div class="dropdown-divider"></div>
+    <a class="dropdown-item" href="{% url 'core:path_gpx_detail' LANGUAGE_CODE object.pk object.pk %}">
+        <img src="{% static "paperclip/fileicons/gpx.png" %}"/> {% trans "GPX" %}
+    </a>
+    <a class="dropdown-item" href="{% url 'core:path_kml_detail' LANGUAGE_CODE object.pk object.pk %}">
+        <img src="{% static "paperclip/fileicons/kml.png" %}"/> {% trans "KML" %}
+    </a>
+{% endblock download %}
+
+{% block detailspanel %}
+    {% if not path.valid %}
+        <div class="alert alert-danger"><strong>{% trans "Not validated" %}</strong></div>
+    {% endif %}
+
+    {{ block.super }}
+{% endblock detailspanel %}
+
+
+{% block mappanel %}
+    {{ block.super }}
+    {% include "altimetry/altimetric_profile_fragment.html" with profile_url="core:path_profile_svg" %}
+{% endblock mappanel %}

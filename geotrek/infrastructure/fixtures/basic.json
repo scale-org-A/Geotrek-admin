@@ -1,0 +1,458 @@
+[
+    {
+        "pk": 4,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Aire de stationnement",
+            "pictogram": "upload/infra-parking.png",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 5,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Aire de stationnement Handicap\u00e9s",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 6,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Enrochement de sout\u00e8nement",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 7,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Gabions de rivi\u00e8re",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 8,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Gabions de sout\u00e8nement",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 9,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Madriers assembl\u00e9s pos\u00e9s sur rive",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 10,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Mur de sout\u00e8nement",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 11,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Passerelle aubann\u00e9e",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 12,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Passerelle d\u00e9montable",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 13,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Passerelle fixe",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 14,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Platelage sur pilotis",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 15,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Pont \u00e0 poutrelles",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 16,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Pont \u00e0 voute",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 17,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Radier enroch\u00e9",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 18,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Seuil de rivi\u00e8re",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 19,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "A",
+            "label": "Sout\u00e8nement gabion bois",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 20,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Banc",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 21,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Barri\u00e8re levante",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 22,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Barri\u00e8res animaux",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 23,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Compteur pi\u00e9tons",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 24,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Compteur routier",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 25,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Dispositif anti-stationnement",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 26,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Emmarchement m\u00e9tallique",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 27,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Fontaine",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 28,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Main courante \u00e0 c\u00e2ble",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 29,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Parc \u00e0 v\u00e9lo",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 30,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Point d'assurance",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 31,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Poubelles",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 32,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Table",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 33,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Table d'orientation",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 34,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Toilettes \u00e0 \u00e9vacuation",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 35,
+        "model": "infrastructure.infrastructuretype",
+        "fields": {
+            "type": "E",
+            "label": "Toilettes s\u00e8ches",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "infrastructure.infrastructurecondition",
+        "fields": {
+            "label": "Neuf",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "infrastructure.infrastructurecondition",
+        "fields": {
+            "label": "Bon \u00e9tat",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 3,
+        "model": "infrastructure.infrastructurecondition",
+        "fields": {
+            "label": "D\u00e9grad\u00e9",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 4,
+        "model": "infrastructure.infrastructurecondition",
+        "fields": {
+            "label": "En ruines",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 5,
+        "model": "infrastructure.infrastructurecondition",
+        "fields": {
+            "label": "Tagu\u00e9",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "infrastructure.infrastructureusagedifficultylevel",
+        "fields": {
+            "label": "Familial",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "infrastructure.infrastructureusagedifficultylevel",
+        "fields": {
+            "label": "Randonneurs moyens",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 3,
+        "model": "infrastructure.infrastructureusagedifficultylevel",
+        "fields": {
+            "label": "Randonneurs sportifs, signal\u00e9tique de prudence au besoin",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "infrastructure.infrastructuremaintenancedifficultylevel",
+        "fields": {
+            "label": "Prudence habituelle",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "infrastructure.infrastructuremaintenancedifficultylevel",
+        "fields": {
+            "label": "Protection recommand\u00e9e",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 3,
+        "model": "infrastructure.infrastructuremaintenancedifficultylevel",
+        "fields": {
+            "label": "Agents form\u00e9s seulement",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "common.accessmean",
+        "fields": {
+            "label": "Pédestre",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 2,
+        "model": "common.accessmean",
+        "fields": {
+            "label": "Véhicule léger",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 3,
+        "model": "common.accessmean",
+        "fields": {
+            "label": "Quad",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    },
+    {
+        "pk": 4,
+        "model": "common.accessmean",
+        "fields": {
+            "label": "4x4",
+            "date_update": "2014-02-12T11:21:48.961Z",
+            "date_insert": "2014-02-12T11:21:48.961Z"
+        }
+    }
+]

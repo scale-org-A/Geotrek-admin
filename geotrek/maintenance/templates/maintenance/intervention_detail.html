@@ -1,0 +1,138 @@
+{% extends "common/common_detail.html" %}
+{% load i18n static mapentity_tags %}
+
+{% block detailspanel %}
+    <table class="table-striped table-bordered table">
+        <tr>
+            <th>{{ intervention|verbose:"name" }}</th>
+            <td>{{ intervention.name }}</td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"begin_date" }}</th>
+            <td>{{ intervention.begin_date }}</td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"end_date" }}</th>
+            <td>{% if intervention.end_date %}{{ intervention.end_date }}
+                {% else %}<span class="none">{% trans "None" %}</span>{% endif %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"stake" }}</th>
+            <td>{% if intervention.stake %}<span class="label">{{ intervention.stake }}</span>
+                {% else %}<span class="none">{% trans "None" %}</span>{% endif %}
+            </td>
+        </tr>
+         <tr>
+            <th>{{ intervention|verbose:"status" }}</th>
+            <td>{% if intervention.status %}{{ intervention.status }}
+                {% else %}<span class="none">{% trans "None" %}</span>{% endif %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"type" }}</th>
+            <td>{% if intervention.type %}{{ intervention.type }}
+                {% else %}<span class="none">{% trans "None" %}</span>{% endif %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"subcontracting" }}</th>
+            <td>{% if intervention.subcontracting %}{% trans "Yes" %}{% else %}{% trans "No" %}{% endif %}</td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"disorders" }}</th>
+            <td>
+                {% for disorder in  intervention.disorders.all %}
+                    {% if forloop.first %}<ul>{% endif %}
+                    <li> {{ disorder }} </li>
+                    {% if forloop.last %}</ul>{% endif %}
+                {% empty %}
+                    <span class="none">{% trans "None" %}</span>
+                {% endfor %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"material_cost" }}</th>
+            <td>{{ intervention.material_cost|floatformat:2 }} &euro;</td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"heliport_cost" }}</th>
+            <td>{{ intervention.heliport_cost|floatformat:2 }} &euro;</td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"contractor_cost" }}</th>
+            <td>{{ intervention.contractor_cost|floatformat:2 }} &euro;</td>
+        </tr>
+        <tr>
+            <th>{% trans "Mandays cost" %}</th>
+            <td>
+                {% for md in intervention.manday_set.all %}
+                    {% if forloop.first %}
+                    <table>
+                    <thead><th>{% trans "Job" %}</th><th>{% trans "Mandays" %}</th><th>{% trans "Cost" %}</th></thead>
+                    <tbody>
+                    {% endif %}
+                    <tr><td>{{ md.job }}</td><td>{{ md.nb_days|floatformat:1 }}</td><td>{{ md.cost|floatformat:2 }}</td></tr>
+                    {% if forloop.last %}
+                    <tr class="total"><td>{% trans "Total" %}</td><td>{{ intervention.total_manday|floatformat:1 }}</td><td>{{ intervention.total_cost_mandays|floatformat:2 }} &euro;</td></tr>
+                    </tbody>
+                    </table>
+                    {% endif %}
+                {% empty %}
+                    <span class="none">{% trans "None" %}</span>
+                {% endfor %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"total_cost" }}</th>
+            <td>{{ intervention.total_cost|floatformat:2 }} &euro;</td>
+        </tr>
+        <tr>
+            <th>{% trans "Related Project" %}</th>
+            <td>{% if intervention.project %}
+                    {{ intervention.project.name_display|safe }}
+                    ({{ intervention.project.begin_year }} - {{ intervention.project.end_year|default:"" }})
+                {% else %} <span class="none">{% trans "None" %}</span>
+                {% endif %}
+            </td>
+        </tr>
+            <tr>
+            <th>{{ intervention|verbose:"contractors" }}</th>
+            <td>
+                {% valuelist intervention.contractors.all %}
+            </td>
+        </tr>
+        <tr>
+            <th>{% trans "Related object" %}</th>
+            <td>{{ intervention.target_display|safe }}</td>
+        </tr>
+        <tr>
+            <th>{% trans "Dimensions" %}</th>
+            <td>{% trans "H:" %} {{ intervention.height|stringformat:".2f" }}m ,
+                {% trans "L:" %} {{ intervention.length|stringformat:".2f" }}m ,
+                {% trans "W:" %} {{ intervention.width|stringformat:".2f" }}m :
+                {{ intervention.area|stringformat:".1f" }}m&sup2;
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"description" }}</th>
+            <td>{% if intervention.description %}{{ intervention.description|safe }}
+                {% else %}<span class="none">{% trans "None" %}</span>{% endif %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"access" }}</th>
+            <td>{% if intervention.access %}{{ intervention.access|safe }}
+                {% else %}<span class="none">{% trans "None" %}</span>{% endif %}
+            </td>
+        </tr>
+        <tr>
+            <th>{{ intervention|verbose:"structure" }}</th>
+            <td>{{ intervention.structure }}</td>
+        </tr>
+    </table>
+    {% include "altimetry/elevationinfo_fragment.html" %}
+    {% include "common/fragments/provider_eid.html" %}
+    {% include "common/fragments/trackinfo.html" %}
+    {{ block.super }}
+{% endblock detailspanel %}

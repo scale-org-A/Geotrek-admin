@@ -1,0 +1,121 @@
+import gpxpy.gpx
+from drf_dynamic_fields import DynamicFieldsMixin
+from mapentity.serializers import GPXSerializer, MapentityGeojsonModelSerializer
+from rest_framework import serializers
+from rest_framework_gis import fields as rest_gis_fields
+from rest_framework_gis.serializers import GeoFeatureModelSerializer
+
+from geotrek.authent.serializers import StructureSerializer
+from geotrek.common.serializers import PictogramSerializerMixin
+
+from . import models as trekking_models
+
+
+class TrekGPXSerializer(GPXSerializer):
+    def end_object(self, trek):
+        super().end_object(trek)
+        for poi in trek.published_pois.all():
+            geom_3d = poi.geom_3d.transform(4326, clone=True)  # GPX uses WGS84
+            wpt = gpxpy.gpx.GPXWaypoint(
+                latitude=geom_3d.y, longitude=geom_3d.x, elevation=geom_3d.z
+            )
+            wpt.name = f"{poi.type}: {poi.name}"
+            wpt.description = poi.description
+            self.gpx.waypoints.append(wpt)
+
+
+class TrekSerializer(DynamicFieldsMixin, serializers.ModelSerializer):
+    length_2d = serializers.SerializerMethodField()
+    name = serializers.CharField(source="name_display")
+    thumbnail = serializers.CharField(source="thumbnail_display")
+
+    def get_length_2d(self, obj):
+        return round(obj.length_2d_display)
+
+    class Meta:
+        model = trekking_models.Trek
+        fields = "__all__"
+
+
+class TrekGeojsonSerializer(MapentityGeojsonModelSerializer):
+    class Meta(MapentityGeojsonModelSerializer.Meta):
+        model = trekking_models.Trek
+        fields = ("id", "name", "published")
+
+
+class POITypeSerializer(PictogramSerializerMixin, serializers.ModelSerializer):
+    class Meta:
+        model = trekking_models.POIType
+        fields = ("id", "pictogram", "label")
+
+
+class POISerializer(DynamicFieldsMixin, serializers.ModelSerializer):
+    name = serializers.CharField(source="name_display")
+    thumbnail = serializers.CharField(source="thumbnail_display")
+
+    class Meta:
+        model = trekking_models.POI
+        fields = "__all__"
+
+
+class POIGeojsonSerializer(MapentityGeojsonModelSerializer):
+    class Meta(MapentityGeojsonModelSerializer.Meta):
+        model = trekking_models.POI
+        fields = ("id", "name", "published")
+
+
+class TrekPOIAPIGeojsonSerializer(GeoFeatureModelSerializer):
+    type = POITypeSerializer()
+    api_geom = rest_gis_fields.GeometryField(read_only=True, precision=7)
+
+    class Meta:
+        model = trekking_models.POI
+        id_field = "id"
+        geo_field = "api_geom"
+        fields = (
+            "id",
+            "name",
+            "type",
+        )
+
+
+class ServiceTypeSerializer(PictogramSerializerMixin, serializers.ModelSerializer):
+    class Meta:
+        model = trekking_models.ServiceType
+        fields = ("id", "pictogram", "name")
+
+
+class ServiceSerializer(DynamicFieldsMixin, serializers.ModelSerializer):
+    name = serializers.CharField(source="name_display")
+    type = serializers.CharField(source="type_display")
+
+    class Meta:
+        model = trekking_models.Service
+        fields = "__all__"
+
+
+class ServiceGeojsonSerializer(MapentityGeojsonModelSerializer):
+    name = serializers.CharField(source="type.name")
+    published = serializers.BooleanField(source="type.published")
+
+    class Meta(MapentityGeojsonModelSerializer.Meta):
+        model = trekking_models.Service
+        fields = ("id", "name", "published")
+
+
+class TrekServiceAPIGeojsonSerializer(GeoFeatureModelSerializer):
+    type = ServiceTypeSerializer()
+    structure = StructureSerializer()
+    # Annotated geom field with API_SRID
+    api_geom = rest_gis_fields.GeometryField(read_only=True, precision=7)
+
+    class Meta:
+        model = trekking_models.Service
+        geo_field = "api_geom"
+        id_field = "id"  # By default on this model it's topo_object = OneToOneField(parent_link=True)
+        fields = (
+            "id",
+            "type",
+            "structure",
+            "api_geom",
+        )

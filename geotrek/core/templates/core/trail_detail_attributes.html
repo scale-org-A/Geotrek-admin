@@ -1,0 +1,43 @@
+{% extends "mapentity/mapentity_detail_attributes.html" %}
+{% load i18n mapentity_tags %}
+
+
+{% block attributes %}
+    <table class="table-striped table-bordered table">
+        <tr>
+            <th>{{ trail|verbose:"structure" }}</th>
+            <td>{{ trail.structure }}</td>
+        </tr>
+        <tr>
+            <th>{{ trail|verbose:"name" }}</th>
+            <td>{{ trail.name }}</td>
+        </tr><tr>
+            <th>{{ trail|verbose:"departure" }}</th>
+            <td>{{ trail.departure }}</td>
+        </tr><tr>
+            <th>{{ trail|verbose:"arrival" }}</th>
+            <td>{{ trail.arrival }}</td>
+        </tr><tr>
+            <th>{{ trail|verbose:"category" }}</th>
+            <td>{{ trail.category|default:""  }}</td>
+        </tr><tr>
+            <th>{{ trail|verbose:"certifications" }}</th>
+            <td>
+            {% for certification in trail.certifications.all %}
+                {{ certification }}</br>
+            {% empty %}
+                  {% trans "No certification" %}
+            {% endfor %}
+            </td>
+        </tr><tr>
+            <th>{{ trail|verbose:"comments" }}</th>
+            <td>{{ trail.comments|safe|linebreaks }}</td>
+        </tr>
+    </table>
+    {% include "altimetry/elevationinfo_fragment.html" %}
+    {% include "common/fragments/provider_eid.html" %}
+    {% include "common/fragments/trackinfo.html" %}
+
+    {{ block.super }}
+
+{% endblock attributes %}

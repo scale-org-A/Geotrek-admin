@@ -1,0 +1,442 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 16:10+0000\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Camille Monchicourt <camille.monchicourt@ecrins-parcnational.fr>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/api/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Medias syncing ..."
+msgstr "Synchronisation des medias…"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Sync mobile ended"
+msgstr "Synchro mobile terminé"
+
+msgid "Launch Sync Mobile"
+msgstr "Lancer la synchro mobile"
+
+msgid "Init sync ..."
+msgstr "Synchronisation des media…"
+
+msgid "Show all difficulties"
+msgstr "Afficher toutes les difficultés"
+
+msgid "Hide all difficulties"
+msgstr "Ne plus afficher toutes les difficultés"
+
+msgid "Show all lengths"
+msgstr "Afficher toutes les distances"
+
+msgid "Hide all lengths"
+msgstr "Ne plus afficher toutes les distances"
+
+msgid "Show all ascents"
+msgstr "Afficher tous les dénivelés"
+
+msgid "Hide all ascents"
+msgstr "Ne plus afficher tous les dénivelés"
+
+msgid "Show all districts"
+msgstr "Afficher tous les secteurs"
+
+msgid "Hide all districts"
+msgstr "Ne plus afficher tous les secteurs"
+
+msgid "Show all cities"
+msgstr "Afficher toutes les communes"
+
+msgid "Hide all cities"
+msgstr "Ne plus afficher toutes les communes"
+
+msgid "Show all accessibilities"
+msgstr "Afficher toutes les accessibilités"
+
+msgid "Hide all accessibilities"
+msgstr "Ne plus afficher toutes les accessibilités"
+
+msgid "Show all practices"
+msgstr "Afficher toutes les pratiques"
+
+msgid "Hide all practices"
+msgstr "Ne plus afficher toutes les pratiques"
+
+msgid "Show all durations"
+msgstr "Afficher toutes les durées"
+
+msgid "Hide all durations"
+msgstr "Ne plus afficher toutes les durées"
+
+msgid "Show all themes"
+msgstr "Afficher tous les thèmes"
+
+msgid "Hide all themes"
+msgstr "Ne plus afficher tous les thèmes"
+
+msgid "Show all routes"
+msgstr "Afficher tous les parcours"
+
+msgid "Hide all routes"
+msgstr "Ne plus afficher tous les parcours"
+
+msgid "Length"
+msgstr "Longueur"
+
+msgid "Ascent"
+msgstr "Dénivelé positif"
+
+msgid "Duration"
+msgstr "Durée"
+
+msgid "Difficulty"
+msgstr "Difficulté"
+
+msgid "Practice"
+msgstr "Pratique"
+
+msgid "Accessibilities"
+msgstr "Accessibilités"
+
+msgid "Route"
+msgstr "Parcours"
+
+msgid "Themes"
+msgstr "Thèmes"
+
+msgid "Networks"
+msgstr "Réseaux"
+
+msgid "Information Desks Types"
+msgstr "Types de lieux de renseignement"
+
+msgid "Districts"
+msgstr "Secteurs"
+
+msgid "Cities"
+msgstr "Communes"
+
+msgid "POI types"
+msgstr "Types de POI"
+
+msgid "Touristic content types"
+msgstr "Types de contenu touristique"
+
+msgid "Touristic event types"
+msgstr "Types d'événements touristiques"
+
+msgid "Touristic content categories"
+msgstr "Catégories de contenu touristique"
+
+msgid "Sensitive area practices"
+msgstr "Pratiques en zone sensible"
+
+msgid "Sync verifications"
+msgstr "Vérification de la synchronisation"
+
+msgid "Sync in progress"
+msgstr "Synchronisation en cours"
+
+msgid "An error occured"
+msgstr "Une erreur s'est produite"
+
+msgid "GTM sync"
+msgstr "Sync. GTM"
+
+msgid "Confirmation"
+msgstr "Durée"
+
+msgid "Are you sure you want to sync ?"
+msgstr "Êtes-vous certain de vouloir synchroniser ?"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Sync"
+msgstr "Synchro"
+
+msgid "Set language for translation. Can be all or a two-letters language code."
+msgstr "Définit la langue pour la traduction. Peut être all ou bien un code de langue à deux lettres."
+
+msgid "Limit required fields to increase performances. Example: id,url,geometry."
+msgstr "Limiter les champs de sortie pour améliorer les performances. Exemple : id,url,geometry."
+
+msgid "Omit specified fields to increase performance. Example: url,category."
+msgstr "Supprimer des champs de sortie pour améliorer les performances. Exemple : url,category."
+
+msgid "Filter by one or more object id, comma-separated."
+msgstr "Filtrer par un ou plusieurs identifiant(s), séparés par des virgules."
+
+msgid "Set output format (json / geojson). Default: json. Example: geojson."
+msgstr "Format de sortie (json / geojson). Défaut: json. Exemple : geojson."
+
+msgid "Filter by a bounding box formatted like W-lng,S-lat,E-lng,N-lat (WGS84).Example: 1.15,46.1,1.56,47.6."
+msgstr "Filtrer par une enveloppe formatée telle que W-lng,S-lat,E-lng,N-lat (WGS84). Exemple : 1.15,46.1,1.56,47.6."
+
+msgid "Filter by maximum distance in meters between a point and elements."
+msgstr "Filtrer par la distance maximale en mètres entre le point et les éléments."
+
+msgid "Reference point to compute distance (WGS84). Example: lng,lat."
+msgstr "Point de référence pour calculer la distance (WGS84). Ex : lng,lat."
+
+msgid "Filter by period of occupancy. Month numbers (1-12), comma-separated. any = occupied at any time in the year. ignore = occupied or not. Example: 7,8 for july and august."
+msgstr "Filtrer par période d'occupation. Numéros de mois (1-12) séparés par des virgules. any = occupé à n'importe quel moment de l'année. ignore = occupé ou non. Exemple : 7,8 pour juillet et août."
+
+msgid "Filter by one or more practice id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de pratique, séparés par des virgules."
+
+msgid "Filter by one or more structure id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de structure, séparés par des virgules."
+
+#, python-format
+msgid "(deprecated) replaced by '%(field)s'."
+msgstr "(déprécié) remplacé par '%(field)s'."
+
+msgid "Filter by one or more portal id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de portails, séparés par des virgules."
+
+msgid "Filter by practicability status, false=impracticable, true=practicable."
+msgstr "Filtrer par statut de praticabilité, false=impraticable, true=praticable"
+
+msgid "Filter by one or more vigilance levels id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de niveau de vigilance, séparés par des virgules."
+
+msgid "Filter by one or more types id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de type, séparés par des virgules."
+
+msgid "Exclude one or more types id, comma-separated."
+msgstr "Exclure un ou plusieurs id de type, séparés par des virgules."
+
+msgid "Filter active vigilance areas for a period. Must be setup with end_date. Format is YYYY-MM-JJ."
+msgstr "Filtrer les zones de vigilance actives sur une période. Doit être configuré avec end_date. Le format est YYYY-MM-JJ"
+
+msgid "Filter active vigilance areas for a period. Must be setup with start_date. Format is YYYY-MM-JJ."
+msgstr "Filtrer les zones de vigilance actives sur une période. Doit être configuré avec start_date. Le format est YYYY-MM-JJ"
+
+msgid "Filter by one or more type id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de type, séparés par des virgules."
+
+msgid "Filter by one or multiple site id. It will show only the POIs related to this outdoor site. If multiple sites, they should be separated by commas."
+msgstr "Filtrer par un ou plusieurs identifiants de site. Il affichera uniquementles POI liés à ce site outdoor. S'il s'agit de plusieurs sites, ils doivent être séparés par des virgules."
+
+msgid "Filter by one or multiple Course id. It will show only the POIs related to this outdoor Course. If multiple courses, they should be separated by commas."
+msgstr "Filtrer par un ou plusieurs identifiants de cours. Il n'affichera que les POIliés à ce parcours outdoor. S'il s'agit de plusieurs cours, ils doivent être séparés par des virgules. "
+
+msgid "Filter by a trek id. It will only show the contents related to this trek."
+msgstr ""
+
+msgid "Filter by a touristic content id. It will only show the contents related to this touristic content."
+msgstr ""
+
+msgid "Filter by a touristic event id. It will only show the contents related to this touristic event."
+msgstr "Filtrer par l'id d'un évènement touristique. Le filtre n'affichera que les contenus liés à cet évènement touristique."
+
+msgid "Filter by an outdoor site id. It will only show the contents related to this outdoor site."
+msgstr "Filtrer par l'id d'un site outdoor. Le filtre n'affichera que les contenus liés à ce site outdoor."
+
+msgid "Filter by an outdoor course id. It will only show the contents related to this outdoor course."
+msgstr "Filtrer par l'id d'un parcours outdoor. Le filtre n'affichera que les contenus liés à ce parcours outdoor."
+
+msgid "Filter by one or more city id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de commune, séparés par des virgules."
+
+msgid "Filter by one or more district id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de secteur, séparés par des virgules."
+
+msgid "Filter by one or more themes id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de thème, séparés par des virgules."
+
+msgid "Filter by some case-insensitive text contained in name, description teaser or description."
+msgstr "Filtrer par du texte insensible à la casse contenu dans le nom, le chapeau, ou la description"
+
+msgid "Filter by one or more types id, comma-separated. Logical OR for types in the same list, AND for types in different lists."
+msgstr "Filtrez par un ou plusieurs identifiants de types, séparés par des virgules. OU logiquepour les types dans la même liste, ET pour les types dans des listes différentes. "
+
+msgid "Filter by one or more labels accessibility id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de label d'accessibilité, séparés par des virgules."
+
+msgid "Filter by one or more category id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de catégorie, séparés par des virgules."
+
+msgid "Filter by one or more Place id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de lieu d'évènement, séparés par des virgules."
+
+msgid "Filter by one or more organizer, comma-separated."
+msgstr "Filtrer par un ou plusieurs id d'organisateur d'évènements, séparés par des virgules."
+
+msgid "Filter events on bookable boolean : true/false expected"
+msgstr "Filtre les évènements réservables : true/false attendu"
+
+msgid "Filter events on cancelled boolean : true/false expected"
+msgstr "Filtre sur les évènements annulés : true/false attendu"
+
+msgid "Filter events happening before or during date, format YYYY-MM-DD"
+msgstr ""
+
+msgid "Filter events happening after or during date, format YYYY-MM-DD"
+msgstr ""
+
+msgid "Filter objects updated after or during date, format YYYY-MM-DD"
+msgstr ""
+
+msgid "Filter objects updated before or during date, format YYYY-MM-DD"
+msgstr ""
+
+msgid "Filter objects created after or during date, format YYYY-MM-DD"
+msgstr ""
+
+msgid "Filter objects created before or during date, format YYYY-MM-DD"
+msgstr ""
+
+msgid "Filter by practicability status, true=practicable, false=impracticable."
+msgstr "Filtrer par statut de praticabilité, false=impraticable, true=praticable"
+
+msgid "Filter treks that are practicable during the specified period. Expected date format: YYYY-MM-DD. By default, the period used is the current day."
+msgstr "Filtrer les itinéraires qui sont praticable sur la période spécifiée. Format de date attendu : YYYY-MM-DD. Par defaut, la période utilisée est le jour courrant."
+
+msgid "Filter by one or more vigilance area types id related to a trek, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de type de zone de vigilance, séparés par des virgules."
+
+msgid "Exclude by one or more vigilance area types id related to a trek, comma-separated."
+msgstr "Exclure un ou plusieurs id de types de zone de vigilance associés à un itinéraire, séparés par des virgules."
+
+msgid "Filter by minimum duration (hours)."
+msgstr "Filtrer par la durée minimale d'un itinéraire (heures)."
+
+msgid "Filter by maximum duration (hours)."
+msgstr "Filtrer par la durée maximale d'un itinéraire (heures)."
+
+msgid "Filter by minimum length (meters)."
+msgstr "Filtrer par la longueur minimale d'un itinéraire (mètres)."
+
+msgid "Filter by maximum length (meters)."
+msgstr "Filtrer par la longueur maximale d'un itinéraire (mètres)."
+
+msgid "Filter by minimum difficulty level (id)."
+msgstr "Filtrer par le niveau de difficulté minimum (id)."
+
+msgid "Filter by maximum difficulty level (id)."
+msgstr "Filtrer par le niveau de difficulté maximum (id)."
+
+msgid "Filter by minimum ascent (meters)."
+msgstr "Filtrer par le dénivelé positif minimal (mètres)."
+
+msgid "Filter by maximum ascent (meters)."
+msgstr "Filtrer par le dénivelé positif maximal (mètres)."
+
+msgid "Filter by one or more type of accessibility id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de type d'accessibilité, séparés par des virgules."
+
+msgid "Filter by one or more accessibility level id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de niveau d'accessibilité, séparés par des virgules."
+
+msgid "Filter by one or more theme id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de thème, séparés par des virgules."
+
+msgid "Filter by one or more portal id, comma-separateds."
+msgstr "Filtrer par un ou plusieurs id de portail, séparés par des virgules."
+
+msgid "Filter by one or more route id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de parcours, séparés par des virgules."
+
+msgid "Filter by one or more label id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id d'étiquette, séparés par des virgules."
+
+msgid "Exclude one or more label id, comma-separated."
+msgstr "Exclure un ou plusieurs id d'étiquette, séparés par des virgules."
+
+msgid "Filter by some case-insensitive text contained in name, description, description teaser or ambiance."
+msgstr "Filtrer par du texte insensible à la casse contenu dans le nom, la description, le chapeau ou l'ambiance."
+
+msgid "Filter by one or more ratings id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de cotation, séparés par des virgules."
+
+msgid "Filter by one or more networks id, comma-separated."
+msgstr "Filtrer par un ou plusieurs réseaux d'itinéraire, séparés par des virgules."
+
+msgid "Only return sites that are at the top of the hierarchy and have no parent. Use any string to activate."
+msgstr "Ne retourner que les sites qui sont au sommet de la hiérarchie des sites et n'ont pas de parent. Activable par n'importe quelle chaîne de charactères."
+
+msgid "Filter by one or more practices id, comma-separated. Return sites that have theses practices OR have at least one child site that does."
+msgstr "Filtrer par un ou plusieurs id de pratique, séparés par des virgules. Retourne les sites qui ont ces pratiques OU des sites enfants avec ces pratiques."
+
+msgid "Filter by one or more site type id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de type, séparés par des virgules."
+
+msgid "Filter by one or more ratings id, comma-separated. Return sites that have theses ratings OR have at least one child site that does."
+msgstr "Filtrer par un ou plusieurs id de cotation, séparés par des virgules. Retourne les sites qui ont ces cotations OU des sites enfants avec ces cotations."
+
+msgid "Filter by one or more course type id, comma-separated."
+msgstr "Filtrer par un ou plusieurs id de type de parcours, séparés par des virgules."
+
+msgid "A comma-separated list of integers is expected."
+msgstr "Une liste d'entiers séparés par des virgules est attendue."
+
+msgid "Filter by some case-insensitive text contained in name."
+msgstr "Filtrer par du texte insensible à la casse contenu dans le nom."
+
+msgid "Filter by the fact that this label can be used as filter. 'y', 'yes', 't', 'true', 'on', '1' are possible values"
+msgstr "Filtrer par le fait que cette étiquette peut être utilisée comme filtre. 'y', 'yes', 't', 'true', 'on', '1' sont des valeurs possibles"
+
+msgid "Filter by a rating scale id."
+msgstr "Filtrer par l'id d'une échelle de cotation."
+
+msgid "Filter by some case-insensitive text contained in name, scale name or description."
+msgstr "Filtrer par du texte insensible à la casse contenu dans le nom, le nom de l'échelle ou la description."
+
+msgid "Filter by the parent page ID"
+msgstr "Filtrez par l'ID de la page parente"
+
+msgid "Filter by one or more source id, comma-separated."
+msgstr "Filtrez par un ou plusieurs identifiants de source, séparés par des virgules."
+
+msgid "Filter by some case-insensitive text contained in name or content."
+msgstr ""
+
+msgid "Distance (m)"
+msgstr "Distance (m)"
+
+msgid "Altitude (m)"
+msgstr ""
+
+msgid "Altimetry data not available"
+msgstr "Données altimétriques non disponibles"
+
+#, python-format
+msgid "This field is deprecated and will be removed in next releases. Please start using '%(field)s'"
+msgstr "Ce champ est déprécié et sera retiré dans une future version, merci d'utiliser '%(field)s' à la place."
+
+msgid "Geotrek : Signal a mistake"
+msgstr "Geotrek : signalement d'un problème"
+
+msgid ""
+"Hello,\n"
+"\n"
+"We acknowledge receipt of your feedback, thank you for your interest in Geotrek.\n"
+"\n"
+"Best regards,\n"
+"\n"
+"The Geotrek Team\n"
+"http://www.geotrek.fr"
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Nous accusons réception de votre signalement, merci de votre intérêt pour Geotrek.\n"
+"\n"
+"Cordialement,\n"
+"\n"
+"L'équipe Geotrek\n"
+"http://www.geotrek.fr"

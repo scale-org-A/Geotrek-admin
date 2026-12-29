@@ -1,0 +1,364 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-12 11:21+0000\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: German <https://weblate.makina-corpus.net/projects/geotrek-admin/core/de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Geotrek configuration"
+msgstr ""
+
+msgid "Core"
+msgstr ""
+
+msgid "Topology is empty."
+msgstr ""
+
+msgid "Topology is not valid."
+msgstr ""
+
+#, python-format
+msgid "Topology %s does not exist."
+msgstr ""
+
+msgid "Linestring invalid snapping."
+msgstr ""
+
+msgid "Valid topology"
+msgstr ""
+
+msgid "Valid geometry"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Comments"
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "Departure"
+msgstr ""
+
+msgid "Arrival"
+msgstr ""
+
+msgid "Certification labels"
+msgstr ""
+
+msgid "Trail"
+msgstr ""
+
+msgid "Reverse path"
+msgstr ""
+
+msgid "The path will be reversed once saved"
+msgstr ""
+
+msgid "Invalid snapped geometry."
+msgstr ""
+
+msgid "Geometry is not simple."
+msgstr ""
+
+msgid "Geometry overlaps another."
+msgstr ""
+
+msgid "Geometry is not valid."
+msgstr ""
+
+msgid "Certifications"
+msgstr ""
+
+#, python-format
+msgid "You need to add a network of paths before importing '%(model)s' objects"
+msgstr ""
+
+#, python-format
+msgid "Invalid geometry type: should be 'Point', not '%(geom_type)s'"
+msgstr ""
+
+msgid "Cannot import object: geometry is None"
+msgstr ""
+
+#, python-format
+msgid "Could not parse geometry from value '%(value)s'"
+msgstr ""
+
+msgid "Length 2D"
+msgstr ""
+
+msgid "Validity"
+msgstr ""
+
+msgid "Approved by manager"
+msgstr ""
+
+msgid "Visible"
+msgstr ""
+
+msgid "Shown in lists and maps"
+msgstr ""
+
+msgid "Official name"
+msgstr ""
+
+msgid "Remarks"
+msgstr ""
+
+msgid "Departure place"
+msgstr ""
+
+msgid "Arrival place"
+msgstr ""
+
+msgid "Comfort"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Maintenance stake"
+msgstr ""
+
+msgid "Usages"
+msgstr ""
+
+msgid "Networks"
+msgstr ""
+
+msgid "Draft"
+msgstr ""
+
+msgid "2D Length"
+msgstr ""
+
+#, python-format
+msgid "path %d"
+msgstr ""
+
+msgid "Path"
+msgstr ""
+
+msgid "Paths"
+msgstr ""
+
+#, python-brace-format
+msgid "{obj} has been set to draft"
+msgstr ""
+
+msgid "You can't delete this path, some topologies are linked with this path"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Trails"
+msgstr ""
+
+msgid "Treks"
+msgstr ""
+
+msgid "Services"
+msgstr ""
+
+msgid "Pois"
+msgstr ""
+
+msgid "Signages"
+msgstr ""
+
+msgid "Infrastructures"
+msgstr ""
+
+msgid "Interventions"
+msgstr ""
+
+msgid "Offset"
+msgstr ""
+
+msgid "Kind"
+msgstr ""
+
+msgid "Topology"
+msgstr ""
+
+msgid "Topologies"
+msgstr ""
+
+msgid "Start position"
+msgstr ""
+
+msgid "End position"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Path aggregation"
+msgstr ""
+
+msgid "Path aggregations"
+msgstr ""
+
+msgid "Path source"
+msgstr ""
+
+msgid "Path sources"
+msgstr ""
+
+msgid "Stake"
+msgstr ""
+
+msgid "Maintenance stakes"
+msgstr ""
+
+msgid "Comforts"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Trail category"
+msgstr ""
+
+msgid "Trail categories"
+msgstr ""
+
+msgid "Certification label"
+msgstr ""
+
+msgid "Certification status"
+msgstr ""
+
+msgid "Certification statuses"
+msgstr ""
+
+msgid "Certification"
+msgstr ""
+
+msgid "Management"
+msgstr ""
+
+msgid "No information"
+msgstr ""
+
+msgid "Add a new trail"
+msgstr ""
+
+#, python-format
+msgid "%(obj)s has changed state to draft. "
+msgstr ""
+
+#, python-format
+msgid "Do you really wish to delete <strong>%(object)s</strong> ?"
+msgstr ""
+
+msgid "Yes, delete"
+msgstr ""
+
+msgid "No, back to list view"
+msgstr ""
+
+msgid "Different topologies are linked with this path"
+msgstr ""
+
+#, python-format
+msgid "You can't delete <strong>%(object)s</strong>, some topologies are linked with this path. Modify these topologies before deleting this path."
+msgstr ""
+
+msgid "No, back to edit view"
+msgstr ""
+
+msgid "GPX"
+msgstr ""
+
+msgid "KML"
+msgstr ""
+
+msgid "Not validated"
+msgstr ""
+
+msgid "Draft mode"
+msgstr ""
+
+msgid "Select two paths to merge them"
+msgstr ""
+
+msgid "Are you sure you want to merge these paths ?"
+msgstr ""
+
+msgid "Merge"
+msgstr ""
+
+msgid "Merge paths"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "The marker was not dropped on a path."
+msgstr ""
+
+msgid "No routing found for this marker. Please move or delete it."
+msgstr ""
+
+msgid "No certification"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "This field is required."
+msgstr ""
+
+msgid "Access to the requested resource is restricted. You have been redirected."
+msgstr ""
+
+msgid "path"
+msgstr ""
+
+msgid "You should select two paths"
+msgstr ""
+
+msgid "You don't have the right to change these paths"
+msgstr ""
+
+msgid "You can't merge 1 draft path with 1 normal path"
+msgstr ""
+
+msgid "You can't merge 2 paths with a 3rd path in the intersection"
+msgstr ""
+
+msgid "No matching points to merge paths found"
+msgstr ""
+
+msgid "Paths merged successfully"
+msgstr ""

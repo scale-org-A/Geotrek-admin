@@ -1,0 +1,17 @@
+#!/bin/bash
+
+echo "Check dependency graph and fix requirements"
+
+make deps
+
+echo "run Ruff..."
+
+make quality
+status=$?
+
+if test $status -eq 1
+then
+  exit $status
+else
+  echo "Ruff check is ok..."
+fi

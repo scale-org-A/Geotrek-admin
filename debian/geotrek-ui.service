@@ -1,0 +1,16 @@
+[Unit]
+Description=Geotrek-admin UI
+PartOf=geotrek.service
+After=geotrek.service
+StartLimitIntervalSec=30
+StartLimitBurst=2
+
+[Service]
+ExecStart=/opt/geotrek-admin/bin/gunicorn --config=/opt/geotrek-admin/var/conf/gunicorn-geotrek.conf.py geotrek.wsgi
+Restart=on-failure
+User=geotrek
+Group=geotrek
+UMask=002
+
+[Install]
+WantedBy=geotrek.service

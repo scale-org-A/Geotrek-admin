@@ -1,0 +1,203 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-14 08:17+0000\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: French <https://weblate.makina-corpus.net/projects/geotrek-admin/signage/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Signage"
+msgstr "Signalétique"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Intervention year"
+msgstr "Année d'intervention"
+
+msgid "Trail"
+msgstr "Sentier"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "Filter by one or more structure."
+msgstr "Filtrer par une ou plusieurs structure."
+
+msgid "Filter by one or more manager."
+msgstr "Filtrer par un ou plusieurs gestionnaires."
+
+msgid "This order number is already used by another line."
+msgstr "Ce numéro d'ordre est déjà utilisé par une autre ligne."
+
+msgid "Lines"
+msgstr "Lignes"
+
+msgid "Position of the blade on the signage (top=1). Assigning a position that has already been used will shift the positions of the other blades"
+msgstr "Position de la lame sur la signalétique (haut = 1). Si vous attribuez une position déjà utilisée, cela déplacera les positions des autres lames"
+
+msgid "This order number is already used by another blade."
+msgstr "Ce numéro d'ordre est déjà utilisé par une autre lame."
+
+msgid "Blades"
+msgstr "Lames"
+
+msgid "Sealing"
+msgstr "Scellement"
+
+msgid "Sealings"
+msgstr "Scellements"
+
+msgid "Signage Type"
+msgstr "Type de signalétique"
+
+msgid "Signage Types"
+msgstr "Types de signalétique"
+
+msgid "Label"
+msgstr "Libellé"
+
+msgid "Complete description"
+msgstr "Description complète"
+
+msgid "Line pictogram"
+msgstr "Pictogramme de ligne"
+
+msgid "Line pictograms"
+msgstr "Pictogrammes de ligne"
+
+msgid "Signage Condition"
+msgstr "État de signalétique"
+
+msgid "Signage Conditions"
+msgstr "États de signalétique"
+
+msgid "Manager"
+msgstr "Gestionnaire"
+
+msgid "Printed elevation"
+msgstr "Altitude affichée"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Coordinates"
+msgstr "Coordonnées"
+
+msgid "Condition"
+msgstr "État"
+
+msgid "Signages"
+msgstr "Signalétiques"
+
+msgid "Published Signages"
+msgstr "Signalétiques publiées"
+
+msgid "Direction"
+msgstr "Direction"
+
+msgid "Directions"
+msgstr "Directions"
+
+msgid "Blade color"
+msgstr "Couleur de lame"
+
+msgid "Blade colors"
+msgstr "Couleurs de lame"
+
+msgid "Blade type"
+msgstr "Type de lame"
+
+msgid "Blade types"
+msgstr "Types de lame"
+
+msgid "Blade Condition"
+msgstr "État de lame"
+
+msgid "Blade Conditions"
+msgstr "États de lame"
+
+msgid "Number"
+msgstr "Numéro"
+
+msgid "Color"
+msgstr "Couleur"
+
+msgid "City"
+msgstr "Commune"
+
+msgid "Blade"
+msgstr "Lame"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Pictograms"
+msgstr "Pictogrammes"
+
+msgctxt "duration"
+msgid "Time"
+msgstr "Temps"
+
+msgid "Hours:Minutes:Seconds"
+msgstr "Heures:Minutes:Secondes"
+
+msgid "Time"
+msgstr "Temps"
+
+msgid "Line"
+msgstr "Ligne"
+
+msgid "New signage geometry must be points"
+msgstr "Les nouvelles signalétiques doivent être des points"
+
+msgid "None"
+msgstr "Aucun(e)"
+
+msgid "Picto"
+msgstr "Picto"
+
+msgid "Add a line"
+msgstr "Ajouter une ligne"
+
+msgid "Remove"
+msgstr "Supprimer"
+
+msgid "Conditions"
+msgstr "États"
+
+msgid "Add a new blade"
+msgstr "Ajouter une lame"
+
+msgid "Add a new signage"
+msgstr "Ajouter une signalétique"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "meters"
+msgstr "mètres"
+
+msgid "Access is restricted because not all selected items belong to your structure. Use the structure filter to select only authorized items."
+msgstr "L’accès est restreint car tous les éléments sélectionnés n’appartiennent pas à votre structure. Utilisez le filtre par structure pour sélectionner uniquement les éléments autorisés."

@@ -1,0 +1,467 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-28 17:56+0200\n"
+"PO-Revision-Date: 2025-10-22 09:00+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Italian <https://weblate.makina-corpus.net/projects/geotrek-admin/tourism/it/>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.13.3\n"
+
+msgid "Tourism"
+msgstr "Turismo"
+
+msgid "Provider"
+msgstr ""
+
+msgid "After"
+msgstr "Dopo"
+
+msgid "Before"
+msgstr "Prima"
+
+msgid "Completed"
+msgstr "Completato"
+
+msgid "Event"
+msgstr ""
+
+msgid "Assessment"
+msgstr ""
+
+msgid "Participants"
+msgstr ""
+
+msgid "dd/mm/yyyy"
+msgstr "gg/mm/aaaa"
+
+msgid "HH:MM"
+msgstr "HH:MM"
+
+msgid "Please add a participant category in admin interface in order to complete the number of participants."
+msgstr ""
+
+msgid "Start time is unset"
+msgstr ""
+
+msgid "Start time is after end time"
+msgstr ""
+
+msgid "Start date is after end date"
+msgstr ""
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Information desk type"
+msgstr "Tipo di punto informazioni"
+
+msgid "Information desk types"
+msgstr "Tipi di punti d'informazione"
+
+msgid "Label accessibility"
+msgstr ""
+
+msgid "Labels accessibility"
+msgstr ""
+
+msgid "Title"
+msgstr "Titolo"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Description"
+msgstr "Descrizione"
+
+msgid "Brief description"
+msgstr "Breve descrizione"
+
+msgid "Phone"
+msgstr "Telefono"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "Street"
+msgstr "Via"
+
+msgid "Postal code"
+msgstr "Codice postale"
+
+msgid "Municipality"
+msgstr "Comune"
+
+msgid "Accessibility"
+msgstr "Accessibilità"
+
+msgid "Emplacement"
+msgstr "Posizione"
+
+msgid "Information desk"
+msgstr "Punto informazioni"
+
+msgid "Information desks"
+msgstr "Punti di informazione"
+
+msgid "Point"
+msgstr "Punto"
+
+msgid "Line"
+msgstr "Linea"
+
+msgid "Polygon"
+msgstr "Poligono"
+
+msgid "Any"
+msgstr "Tutti"
+
+msgid "First list label"
+msgstr "Nome della prima lista"
+
+msgid "Second list label"
+msgstr "Nome della seconda lista"
+
+msgid "Order"
+msgstr "Ordine"
+
+msgid "Alphabetical order if blank"
+msgstr "Ordine alfabetico se vuoto"
+
+msgid "Color"
+msgstr ""
+
+msgid "Color of the category, only used in mobile."
+msgstr ""
+
+msgid "Touristic content category"
+msgstr "Categoria di contenuti turistici"
+
+msgid "Touristic content categories"
+msgstr "Categorie di contenuti turistici"
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid "First"
+msgstr "Prima"
+
+msgid "Second"
+msgstr "Secondo"
+
+msgid "Touristic content type"
+msgstr "Tipo di contenuto turistico"
+
+msgid "Type1"
+msgstr "Tipo 1"
+
+msgid "First list types"
+msgstr "Tipi nel primo elenco"
+
+msgid "Type2"
+msgstr "Tipo 2"
+
+msgid "Second list types"
+msgstr "Tipi nella seconda lista"
+
+msgid "Description teaser"
+msgstr "Descrizione teaser"
+
+msgid "A brief summary"
+msgstr "Un breve riassunto"
+
+msgid "Complete description"
+msgstr "Descrizione completa"
+
+msgid "Themes"
+msgstr "Temi"
+
+msgid "Main theme(s)"
+msgstr "Temi principali"
+
+msgid "Location"
+msgstr "Posizione"
+
+msgid "Contact"
+msgstr "Contatto"
+
+msgid "Address, phone, etc."
+msgstr "Indirizzo, telefono, ecc."
+
+msgid "Practical info"
+msgstr "Info pratiche"
+
+msgid "Anything worth to know"
+msgstr "Buono a sapersi"
+
+msgid "Type 1"
+msgstr "Tipo 1"
+
+msgid "Type 2"
+msgstr "Tipo 2"
+
+msgid "Source"
+msgstr "Fonte"
+
+msgid "Portal"
+msgstr "Portale"
+
+msgid "Reservation system"
+msgstr ""
+
+msgid "Reservation ID"
+msgstr "ID di prenotazione"
+
+msgid "Approved"
+msgstr "Approvato"
+
+msgid "Indicates whether the content has a label or brand"
+msgstr ""
+
+msgid "Touristic content"
+msgstr "Contenuto turistico"
+
+msgid "Touristic contents"
+msgstr "Contenuti turistici"
+
+msgid "Published touristic contents"
+msgstr "Contenuti turistici pubblicati"
+
+msgid "Signages"
+msgstr ""
+
+msgid "Infrastructures"
+msgstr ""
+
+msgid "Touristic event type"
+msgstr "Tipo di evento turistico"
+
+msgid "Touristic event types"
+msgstr "Tipi di eventi turistici"
+
+msgid "Cancellation reason"
+msgstr ""
+
+msgid "Cancellation reasons"
+msgstr ""
+
+msgid "Event place"
+msgstr ""
+
+msgid "Event places"
+msgstr ""
+
+msgid "Organizer"
+msgstr "Organizzatore"
+
+msgid "Organizers"
+msgstr "Organizzatori"
+
+msgid "Begin date"
+msgstr "Data di inizio"
+
+msgid "End date"
+msgstr "Data di fine"
+
+msgid "Duration"
+msgstr "Durata"
+
+msgid "3 days, season, ..."
+msgstr "3 giorni, stagione, ...."
+
+msgid "Meeting point"
+msgstr "Punto d'incontro"
+
+msgid "Where exactly ?"
+msgstr ""
+
+msgid "Start time"
+msgstr "Orario della riunione"
+
+msgid "11:00, 23:30"
+msgstr "11:00, 23:30"
+
+msgid "End time"
+msgstr ""
+
+msgid "Speaker"
+msgstr "Altoparlante"
+
+msgid "Capacity"
+msgstr "Numero di partecipanti"
+
+msgid "Booking"
+msgstr "Prenotazione"
+
+msgid "Target audience"
+msgstr "Pubblico destinatario"
+
+msgid "Recommandations / To plan / Advices"
+msgstr "Raccomandazioni / A pianificare / Consigli"
+
+msgid "Bookable"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "Boolean indicating if Event is cancelled"
+msgstr ""
+
+msgid "Preparation duration"
+msgstr ""
+
+msgid "In hours (1.5 = 1 h 30, 24 = 1 day, 48 = 2 days)"
+msgstr ""
+
+msgid "Intervention duration"
+msgstr ""
+
+msgid "Price"
+msgstr ""
+
+msgid "0 means free"
+msgstr ""
+
+msgid "Select a place in the list or locate the event directly on the map"
+msgstr ""
+
+msgid "Number of participants"
+msgstr ""
+
+msgid "Touristic event"
+msgstr "Evento turistico"
+
+msgid "Touristic events"
+msgstr "Eventi turistici"
+
+#, python-brace-format
+msgid "starting from {begin}"
+msgstr "a partire da {begin}"
+
+#, python-brace-format
+msgid "from {begin} to {end}"
+msgstr "da {begin} a {end}"
+
+msgid "Display order"
+msgstr ""
+
+msgid "Participant category"
+msgstr ""
+
+msgid "Participant categories"
+msgstr ""
+
+msgid "Published touristic events"
+msgstr "Pubblicato eventi turistici"
+
+#, python-brace-format
+msgid "Type 1 '{subval}' does not exist for category '{cat}'. Please add it"
+msgstr "Il tipo 1 '{subval}' non esiste per la categoria '{cat}'. Si prega di aggiungerlo"
+
+#, python-brace-format
+msgid "Type 2 '{subval}' does not exist for category '{cat}'. Please add it"
+msgstr "Il tipo 2 '{subval}' non esiste per la categoria '{cat}'. Si prega di aggiungerlo"
+
+#, python-format
+msgid "Cannot link information desk to trek: could not find trek with UUID %(uuid)s"
+msgstr ""
+
+#, python-format
+msgid "%(housenumber)s %(street)s"
+msgstr ""
+
+#, python-format
+msgid "%(postcode)s, %(city)s"
+msgstr ""
+
+#, python-format
+msgid ""
+"%(street)s\n"
+"%(city)s"
+msgstr ""
+
+msgid "Add a new touristic content"
+msgstr "Aggiungere un nuovo contenuto turistico"
+
+msgid "Add a new touristic event"
+msgstr "Aggiungere un nuovo evento turistico"
+
+msgid "Data sources"
+msgstr "Fonti di dati esterne"
+
+msgid "No result"
+msgstr "Nessun risultato"
+
+msgid "Choose value(s)"
+msgstr "Scegliere il valore (i)"
+
+msgid "Public print"
+msgstr ""
+
+msgid "Print"
+msgstr "Stampa"
+
+msgid "Public print booklet"
+msgstr ""
+
+msgid "Print booklet"
+msgstr ""
+
+msgid "yes,no"
+msgstr "si, no"
+
+msgid "None"
+msgstr "Nessuna"
+
+msgid "Thumbnail"
+msgstr "Thumbnail"
+
+msgid "Powered by geotrek.fr"
+msgstr "Realizzato da geotrek.fr"
+
+msgid "Attribution"
+msgstr "Attribuzione"
+
+msgid "Useful information"
+msgstr "Informazioni utili"
+
+msgid "Geographical location"
+msgstr "Posizione geografica"
+
+msgid "All useful information"
+msgstr "Tutte le informazioni utili"
+
+msgid "Yes,No"
+msgstr ""
+
+msgid "Number"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Add Organizer"
+msgstr ""
+
+msgid "Invalid geometry value."
+msgstr "Valore geometrico non valido"
