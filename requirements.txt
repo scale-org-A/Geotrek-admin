@@ -310,7 +310,7 @@ pillow==13.0.0
     #   reportlab
     #   svglib
     #   weasyprint
-pmtiles==3.8.1
+pmtiles==3.8.2
     # via django-mapbox-baselayer
 prompt-toolkit==3.0.53
     # via click-repl
