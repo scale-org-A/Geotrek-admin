@@ -186,7 +186,7 @@ djangorestframework==3.18.3
     #   drf-spectacular
     #   drf-yasg
     #   mapentity
-djangorestframework-datatables==0.7.2
+djangorestframework-datatables==0.8.0
     # via mapentity
 djangorestframework-gis==1.3.0
     # via mapentity
