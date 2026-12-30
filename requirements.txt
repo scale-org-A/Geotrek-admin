@@ -320,7 +320,7 @@ psutil==7.2.2
     # via pymupdf
 psycopg==3.3.9
     # via geotrek (setup.py)
-psycopg-c==3.3.9
+psycopg-c==3.3.11
     # via psycopg
 psycopg-pool==3.3.3
     # via psycopg
